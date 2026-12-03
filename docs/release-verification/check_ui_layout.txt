@@ -1,0 +1,13 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+UI LAYOUT 1280x800-en-100 · 798 cumulative states
+UI LAYOUT 1920x1080-fr-115 · 1596 cumulative states
+UI LAYOUT 2560x1080-fa-130 · 2394 cumulative states
+UI LAYOUT 1024x768-en_XA-130 · 3192 cumulative states
+UI LAYOUT 844x390-en-100 · 3990 cumulative states
+UI LAYOUT 844x390-fa-130 · 4788 cumulative states
+UI LAYOUT 640x360-fr-130 · 5586 cumulative states
+UI LAYOUT 640x360-en_XA-130 · 6384 cumulative states
+UI LAYOUT 640x360-fa-130 · 7182 cumulative states
+UI LAYOUT 1280x720-en-115 · 7980 cumulative states
+UI LAYOUT 7984 states, 2120 dialogue lines, 0 layout issues, 0 distinct text trims

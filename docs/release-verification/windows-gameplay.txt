@@ -1,0 +1,6 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+DUCK PARADE unsafe release 8.97s, outcome duck_collision
+DUCK PARADE direct first arrival 20.70s, total 97.60s, 28.30s holds, stops ["U", "U", "M", "U", "U", "L", "M", "U", "U", "L"]
+DUCK PARADE staging first arrival 18.07s, total 102.23s, 7.30s holds, stops ["U", "U", "M", "U", "U", "L", "M", "U", "U", "L"]
+DUCK PARADE 0 issues

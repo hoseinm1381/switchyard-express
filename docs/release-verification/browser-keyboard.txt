@@ -1,0 +1,1 @@
+WEB a remapped point key persisted in IndexedDB and operated the correct turnout after reload.

@@ -1,0 +1,4 @@
+WEB canvas 1688 × 780 at 844 × 390 CSS and DPR 2.
+WEB active page regained focus and accepted input after real tab backgrounding.
+WEB landscape touch and both phone and tablet portrait notices passed.
+WEB diorama rendered at 1920 × 1080 and opened the campaign.

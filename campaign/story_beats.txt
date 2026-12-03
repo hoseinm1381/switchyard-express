@@ -1,0 +1,21 @@
+# Mission | clip number | phase | speaker and text
+01 | 5 | opening | W Before the bakery opens, before the milk carts come out, the valley wakes to our whistle. Good morning, dispatcher.
+01 | 6 | intro | P Tap the junction or press D to change where it points. The arrow shows where the next train will go.
+01 | 7 | intro | W Take all the time you need to set the points. The timetable only starts when you choose to begin dispatch.
+02 | 5 | intro | P A departure ticket shows its train's stops in order. Tap the ticket to trace its route over the map.
+03 | 5 | intro | W When the ducks are off the rails, tap the signal to let the train proceed. The countdown tells you when to look.
+04 | 5 | intro | P Pause whenever you need to. You can still turn a junction while the trains are standing still.
+08 | 5 | outro | W Keep the photograph where the morning light can reach it. I want us to see whose railway we're leaving behind.
+09 | 5 | opening | P Fogbrook smells of wet timber and the last apples of the year. Somewhere across that lake is the next piece of our story.
+16 | 5 | outro | B That whistle traveled uphill. If we go after it, pack gloves, hot tea, and enough lamp oil for the way back.
+17 | 5 | opening | B The air gets thin up here. Listen for the bell before each bend. That's the mountain telling us which track is free.
+24 | 5 | outro | N Up here, somebody saved a whole railway in a bell book. Let's see what the city saved in its blueprints.
+25 | 5 | opening | S Welcome to Brassbell. The clock is visible in every ward and there is a very good reason for that.
+32 | 5 | outro | S The rails have carried us this far. When the rain comes, I will answer whichever signal you need me to answer.
+33 | 5 | opening | W The rain is moving down the valley. The people in its path are putting their names on our timetable now.
+37 | 5 | intro | B Let the runaway enter the rescue siding, then hit the emergency brake. We need the engine clear of the points first.
+40 | 5 | outro | P The rain took half the names off that old sign. But the first letter is still there. Tomorrow we'll find the rest.
+41 | 5 | opening | W Elio and I made a promise at the first Heartline marker. When we grew up, we said, we'd ride to the other end.
+44 | 5 | outro | E I kept the porch lamp on through every storm. On the last clear night, I saw your lamp answering mine.
+48 | 5 | outro | P I wrote the first departure for tomorrow. Then I wrote another one for the day after. It felt wonderful to leave room on the page.
+48 | 6 | outro | E It's early yet. Pour another cup, Wren. We have time to watch the first train come in.

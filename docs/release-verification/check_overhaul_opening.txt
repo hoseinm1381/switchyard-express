@@ -1,0 +1,6 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+OPENING shift 1 25.7s simulation, 25.7s wall, first delivery 13.2s from launch
+OPENING shift 2 91.2s simulation, 46.5s wall, first delivery 7.4s from launch
+OPENING shift 3 97.6s simulation, 73.0s wall, first delivery 10.2s from launch
+OPENING 0 failures, 166.6s wall with deliberate failure and retry

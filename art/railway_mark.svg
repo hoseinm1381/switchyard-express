@@ -1,0 +1,14 @@
+<!-- Train glyph from lucide-static v0.468.0, ISC. See licenses/lucide.txt. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="6" y="6" width="244" height="244" rx="53" fill="#142a2a"/>
+  <rect x="15" y="15" width="226" height="226" rx="46" fill="none" stroke="#b98b58" stroke-width="5"/>
+  <circle cx="128" cy="128" r="86" fill="#253e39" stroke="#e9b573" stroke-width="4"/>
+  <g transform="translate(57 57) scale(5.92)" fill="none" stroke="#ffe6b9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
+  <path d="m9 15-1-1" />
+  <path d="m15 15 1-1" />
+  <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
+  <path d="m8 19-2 3" />
+  <path d="m16 19 2 3" />
+  </g>
+</svg>

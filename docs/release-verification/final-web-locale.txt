@@ -1,0 +1,1 @@
+WEB Persian persisted after reload, rendered the portrait notice, and accepted landscape turnout touch input.

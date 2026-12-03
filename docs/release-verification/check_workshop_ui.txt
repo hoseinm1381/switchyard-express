@@ -1,0 +1,23 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+PASS Showroom fill 0.61
+PASS Fresh profile shows available stock with local price
+PASS Fresh profile shows chapter rewards and unlock condition
+PASS Catalog selection replaces actual locomotive
+PASS Preview never changes the economy or inventory
+PASS Unowned appearance can be previewed without purchase
+PASS Drag eases the turntable
+PASS Zoom eases camera
+PASS Reset returns to initial cinematic view
+PASS Garage routes to selected shop item
+PASS Confirmation identifies the coin price accessibly
+PASS Cancel leaves balance and ownership intact
+PASS One confirmed purchase, one debit
+PASS Garage equips purchased cosmetic
+PASS Garage balance uses accessible coin chip
+PASS Owned engine exposes all six swappable parts
+PASS Fitted parts persist after reopening the save
+PASS Purchase, balance and equipment survive actual save reload
+PASS Unequip restores default appearance
+PASS Compact Persian large-text purchase/equip actions remain inside viewport
+WORKSHOP INTERACTION 0 issues

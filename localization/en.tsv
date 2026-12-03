@@ -1,0 +1,585 @@
+ui.ambience_volume	Ambience
+ui.interface_volume	Interface sounds
+ui.endless_whistlewood	Use the upper loop for the post and keep the country market approach open for freight.
+ui.endless_fogbrook	Use the departure tickets through mist. A closed landing leaves Lamplight and Timber Pier available.
+ui.endless_frostpeak	Let the tunnel empty before the opposite approach enters. The snowplow gets first passage when the drift returns.
+ui.endless_brassbell	Fit passenger arrivals around rotating platform closures and leave space ahead of the express.
+ui.endless_heartline	Expect some trains to stay on after the first platform. Look ahead to their second and third calls.
+ui.endless_festival	Keep the local routes moving between the longer commemorative services and the bridge lifts.
+ui.endless_recovery_clock	Recovery ends in {time}
+ui.failure_map	Track diagram with the failed service marked by a stop sign
+ui.locomotive_build_use	Mail fleet model · Livery on all engines
+ui.route_ready	Next stop aligned
+ui.route_reserved	Occupied block
+ui.route_wrong_stop	Wrong destination
+ui.route_held	Signal at hold
+ui.forecast_closes	{hazard} closes in {time}
+ui.forecast_reopens	{hazard} reopens in {time}
+ui.route_block_note	{block} · {message}
+ui.ticket_at_stop	At stop
+ui.ticket_held	Held
+ui.ticket_queued	Queued
+ui.ticket_blocked	Blocked
+ui.result_holding	Time held {time} · Emergency stops {brakes}
+ui.tutorial_post_office	Inspect ticket 01. If the points lead to the Post Office, begin dispatch.
+ui.tutorial_bakery_ticket	Check ticket 01 and its deadline. Confirm that the points lead uphill to the Bakery.
+ui.tutorial_duck_signal	Leave the flat-bar signal on hold for the ducks. Release it when the crossing clears.
+ui.tutorial_next_bellflower	Post delivered. Set the points for Bellflower before service 02 arrives.
+achievement.bright.description	Clear the three-station restoration shift.
+achievement.bright.title	Keepers of the Light
+achievement.chapter1.description	Complete the Whistlewood chapter.
+achievement.chapter1.title	Whistlewood Hand
+achievement.chapter2.description	Complete the Fogbrook chapter.
+achievement.chapter2.title	Fog Lamp
+achievement.chapter3.description	Complete the Frostpeak chapter.
+achievement.chapter3.title	High Country
+achievement.chapter4.description	Complete the Brassbell chapter.
+achievement.chapter4.title	Brass Stamp
+achievement.chapter5.description	Complete the Stormwatch chapter.
+achievement.chapter5.title	After the Rain
+achievement.chapter6.description	Complete the Heartline chapter.
+achievement.chapter6.title	One Valley
+achievement.choice.description	Finish a shift with an optional objective met.
+achievement.choice.title	On the Right Track
+achievement.collection.description	Own ten cosmetics.
+achievement.collection.title	Engine Collector
+achievement.collection2.description	Own thirty cosmetics.
+achievement.collection2.title	Valley Wardrobe
+achievement.endless.description	Set a record on any endless map.
+achievement.endless.title	Open Timetable
+achievement.favorite.description	Favorite any cosmetic.
+achievement.favorite.title	My Favorite
+achievement.finish.description	Finish the story and bring everyone home.
+achievement.finish.title	The Last Whistle
+achievement.first.description	Clear your first story shift.
+achievement.first.title	First Dispatch
+achievement.freight.description	Dispatch one hundred final deliveries.
+achievement.freight.title	Whole Trainload
+achievement.midnight.description	Clear the commemorative Midnight Train run.
+achievement.midnight.title	Midnight Ticket
+achievement.no_stop.description	Clear a mission without Emergency.
+achievement.no_stop.title	Steady Hands
+achievement.perfect.description	Earn three stars on a story shift.
+achievement.perfect.title	Gold Standard
+achievement.repair.description	Repair a section using a maintenance service.
+achievement.repair.title	With a Wrench
+achievement.repair12.description	Repair twelve track sections.
+achievement.repair12.title	Permanent Way
+achievement.rookie.description	Clear four story shifts.
+achievement.rookie.title	Signed On
+achievement.runaway.description	Clear the runaway freight shift.
+achievement.runaway.title	Catch of the Day
+achievement.shopping.description	Buy a cosmetic.
+achievement.shopping.title	First Coat
+achievement.star100.description	Reach 100 stars.
+achievement.star100.title	Signal in the Sky
+achievement.star20.description	Reach 20 stars.
+achievement.star20.title	Constellation
+achievement.star60.description	Reach 60 stars.
+achievement.star60.title	Night Watch
+achievement.ten.description	Make ten deliveries in an endless session.
+achievement.ten.title	A Good Run
+achievement.twenty.description	Make twenty-five deliveries in an endless session.
+achievement.twenty.title	Through Service
+achievement.wear.description	Equip a cosmetic.
+achievement.wear.title	Dressed for the Yard
+achievement.world.description	Set a record on all five endless maps.
+achievement.world.title	Valley Circuit
+cosmetic.category.hats	Conductor Hats
+cosmetic.category.locomotives	Locomotives
+cosmetic.category.signals	Signal Posts
+cosmetic.category.stations	Station Decor
+cosmetic.category.wagons	Wagons
+cosmetic.category.whistles	Whistle Effects
+cosmetic.item.0_0	Strawberry Express
+cosmetic.item.0_1	Honeybee Engine
+cosmetic.item.0_10	Firefly Flyer
+cosmetic.item.0_11	Midnight Star
+cosmetic.item.0_12	Marigold Runner
+cosmetic.item.0_13	Moonstone
+cosmetic.item.0_14	Peppermint Special
+cosmetic.item.0_15	Golden Whistle
+cosmetic.item.0_2	Royal Blue
+cosmetic.item.0_3	Little Dragon
+cosmetic.item.0_4	Cherry Blossom
+cosmetic.item.0_5	Snowflake Special
+cosmetic.item.0_6	Clockwork Copper
+cosmetic.item.0_7	Forest Friend
+cosmetic.item.0_8	Rainbow Rocket
+cosmetic.item.0_9	Cozy Cocoa
+cosmetic.item.1_0	Candy Van
+cosmetic.item.1_1	Flower Basket
+cosmetic.item.1_10	Chalk Hopper
+cosmetic.item.1_11	Voyager
+cosmetic.item.1_2	Vintage Mail
+cosmetic.item.1_3	Gold Freight
+cosmetic.item.1_4	Winter Cabin
+cosmetic.item.1_5	Festival Carriage
+cosmetic.item.1_6	Fruit Crates
+cosmetic.item.1_7	Moon Coach
+cosmetic.item.1_8	Union Parcel
+cosmetic.item.1_9	Royal Sleeper
+cosmetic.item.2_0	Mint Semaphore
+cosmetic.item.2_1	Ember Lantern
+cosmetic.item.2_2	White Chevron
+cosmetic.item.2_3	Blue Disc
+cosmetic.item.2_4	Hearth Beacon
+cosmetic.item.2_5	Snow Standard
+cosmetic.item.2_6	City Brass
+cosmetic.item.2_7	Raspberry Post
+cosmetic.item.2_8	Twin Lantern
+cosmetic.item.2_9	Heartline Signal
+cosmetic.item.3_0	Window Box
+cosmetic.item.3_1	Paper Lanterns
+cosmetic.item.3_2	Bunting
+cosmetic.item.3_3	Grand Clock
+cosmetic.item.3_4	Rose Garden
+cosmetic.item.3_5	Snow Crests
+cosmetic.item.3_6	Clockwork Roof
+cosmetic.item.3_7	Rain Pots
+cosmetic.item.3_8	Orchard Barrels
+cosmetic.item.3_9	Reunion Arch
+cosmetic.item.4_0	Rose Petals
+cosmetic.item.4_1	Firefly Trail
+cosmetic.item.4_2	Snow Dust
+cosmetic.item.4_3	Sugar Sparks
+cosmetic.item.4_4	Mint Steam
+cosmetic.item.4_5	Ink Rings
+cosmetic.item.4_6	Star Song
+cosmetic.item.4_7	Gold Notes
+cosmetic.item.5_0	Station Cap
+cosmetic.item.5_1	Newsboy Hat
+cosmetic.item.5_2	Gardener's Bonnet
+cosmetic.item.5_3	Little Crown
+cosmetic.item.5_4	Snow Hood
+cosmetic.item.5_5	Fire Helmet
+cosmetic.item.5_6	Festival Topper
+cosmetic.item.5_7	Heartline Cap
+failure.collision.hint	The fault bypasses the interlock. Hold the signal until the occupied track goes dark.
+failure.duck_collision.title	A train hit the ducks
+failure.duck_collision.hint	Hold the signal until the ducks clear the rails, or send trains along the bypass.
+ui.duck_route_warning	Ducks on the rails. Hold the signal.
+failure.collision.title	Unprotected crossing conflict
+failure.congestion.hint	Stage slower trains at signals before they back up into shared junctions. Clear platforms to relieve yard pressure.
+failure.congestion.title	Yard gridlocked by congestion
+failure.dead_end.hint	Inspect the track before releasing the service.
+failure.dead_end.title	Train reached the end of the line
+failure.deadline.hint	Prepare the express or rescue route before its departure. Hold the slower train clear of the shared block.
+failure.deadline.title	Delivery window missed
+failure.runaway.hint	Set the points to Catch Siding. Use Emergency after the freight is halfway along it.
+failure.runaway.title	Runaway freight reached the end of the siding
+failure.wrong_station.hint	Compare the next station on the train's ticket with its highlighted route before opening the signal.
+failure.wrong_station.title	Wrong platform
+ui.20_rail_coins_earned	20 Rail Coins earned
+ui.a_flat_bar_holds_the_train_a_chevron	A flat bar holds the train. A chevron lets it proceed when the block is clear.
+ui.a_temporary_closure_blocks_this_route	A temporary closure blocks this route.
+ui.achievements	Achievements
+ui.ad_unavailable	Ad unavailable
+ui.add_to_favorites	Add to favorites
+ui.added_to_your_garage	Added to your garage.
+ui.an_original_railway_story_set_in_whistlewood_valley	An original miniature railway story set in Whistlewood Valley. Built with Godot and Blender.
+ui.congestion_warning	Yard congestion rising — stage slower trains at signals to clear shared junctions.
+ui.another_train_occupies_the_route	Another train occupies the route.
+ui.back	Back
+ui.begin_dispatch	Begin Dispatch
+ui.dispatch_compact	Dispatch
+ui.brake_compact	Brake
+ui.begin_story	Begin Story
+ui.brief	Brief
+ui.buy_for_s	Buy · %s
+ui.chapter_d	Chapter %s
+ui.chapter_rewards	Chapter rewards · {items}
+ui.clear_the_first_two_story_shifts_to_unlock	Clear the first two story shifts to unlock endless mode.
+ui.compare_the_route_preview_with_the_first_station	Compare the route preview with the first station printed on the train's ticket.
+ui.confirm	Confirm
+ui.continue	Continue
+ui.cosmetic_shop	Cosmetic Shop
+ui.shop_compact	Shop
+ui.credits	Credits
+ui.d_of_3_stars	%s of %s stars
+ui.departure_board	Departure Board
+ui.departures_compact	Departures
+ui.due_ds	Due %ss
+ui.effects	Effects
+ui.emergency	Emergency
+ui.emergency_brake_applied	Emergency brake applied.
+ui.emergency_ds	Emergency %ss
+ui.end_shift	End Shift
+ui.endless_mode	Endless Mode
+ui.endless_shift	Endless Shift
+ui.english_character_voices_were_designed_and_synthesized_with	English character voices were designed and synthesized with Qwen3-TTS. Railway and interface audio uses licensed recordings credited below.
+ui.equip	Equip
+ui.equipped	Equipped
+ui.favorite	Favorite
+ui.follow_service_s_to_s_adjust_any_gold	Follow service %s to %s. Adjust any gold junction on its route.
+ui.high_contrast	High contrast
+ui.hint	Hint
+ui.journal	Journal
+ui.keyboard_shortcuts	Keyboard shortcuts
+ui.key_play	Begin, pause or resume
+ui.key_emergency	Emergency brake
+ui.key_hint	Show a hint
+ui.key_slow	Half speed
+ui.key_normal	Normal speed
+ui.key_fast	Double speed
+ui.key_point	Points {n}
+ui.key_signal	Signal {n}
+ui.key_space	Space
+ui.key_show_labels	Show keys on the board
+ui.key_restore	Restore default keys
+ui.key_instructions	Select an action to change its key. If you choose a key already in use, the two actions swap keys. Esc always pauses dispatch.
+ui.key_binding	{action} · {key}
+ui.key_capture	Press a key for {action}. Press Esc to cancel.
+ui.key_invalid	Press a letter, a number on the top row, or Space by itself. Press Esc to cancel.
+ui.key_save_failed	The keys could not be saved. Try again.
+ui.language	Language
+ui.locked	Locked
+ui.main_menu	Main Menu
+ui.master_volume	Master volume
+ui.mastery_avoid_emergency_and_keep_total_holds_under	Mastery · Avoid Emergency and keep total holds under {duration}.
+ui.mastery_challenge_available_on_replay	Mastery challenge available on replay
+ui.mastery_challenge_complete	Mastery challenge complete
+ui.mastery_finish_within_d_seconds	Mastery · Finish within {duration}.
+ui.mastery_keep_total_signal_and_track_holds_under	Mastery · Keep total signal and track holds under {duration}.
+ui.mastery_repair_d_blocks_without_using_emergency	Mastery · Repair {blocks} without using Emergency.
+ui.mastery_stop_the_freight_with_one_well_timed	Mastery · Stop the freight with one well-timed use of Emergency.
+ui.mission_brief	Mission Brief
+ui.music	Music
+ui.next	Next
+ui.next_mission	Next Mission
+ui.opening_services	Opening services
+ui.optional_ad_20_rail_coins	Optional ad · 20 Rail Coins
+ui.owned	Owned
+ui.pause	Pause
+ui.paused	Paused
+ui.achievement_count	{unlocked} of {total} commendations
+ui.settings_reading	Language and accessibility
+ui.settings_audio	Audio desk
+ui.journal_chapter_scenes_unlock	Finish a chapter to add its scene to the journal.
+ui.journal_first_entry	Complete your first shift to start the journal.
+ui.journal_entries	Dispatch entries
+ui.credits_sources	Music, sound and assets
+ui.play_voice	Play Voice
+ui.progress_and_settings_are_saved_on_this_device	Progress and settings are saved on this device. The standalone game does not send player data.
+ui.reduced_motion	Reduced motion
+ui.relaxed_timing	Relaxed timing
+ui.remove_favorite	Remove favorite
+ui.repair	REPAIR
+ui.reset_all_progress_and_settings_on_this_device	Reset all progress and settings on this device?
+ui.reset_local_progress	Reset local progress
+ui.reset_view	Fit network
+ui.zoom_in	Zoom in
+ui.zoom_out	Zoom out
+ui.rotate_left	Rotate left
+ui.rotate_right	Rotate right
+ui.restart	Restart
+ui.retry	Retry
+ui.review_the_departure_board_and_try_again	Review the departure board and try again.
+ui.reward_for_completing_chapter_d	Reward for completing chapter %s.
+ui.route_aligned_with_the_next_station	Route aligned with the next station.
+ui.running	Running
+ui.s_rail_district	%s rail district
+ui.s_s	%s  %s
+ui.save_storage_needs_attention_recovered_progress_is_shown	Save storage needs attention. Recovered progress is shown when available.
+ui.service_s_arrived_at_s	Service %s arrived at %s.
+ui.service_s_s	Service %s. %s
+ui.set_the_points_during_planning_then_begin_the	Set the points during planning, then begin the dispatch.
+ui.settings	Settings
+ui.shift_complete	Shift complete
+ui.shift_ended	Shift ended
+ui.shift_paused_you_can_set_points_and_signals	Shift paused. You can set points and signals while planning.
+ui.shift_report	Shift Report
+ui.signal_released	Signal released.
+ui.signal_set_to_hold	Signal set to hold.
+ui.skip	Skip
+ui.skip_voice	Skip voice
+ui.soundtrack	Soundtrack
+ui.soundtrack_attribution	Abstraction · Tallbeard Studios\nCreative Commons CC0 1.0 · creativecommons.org/publicdomain/zero/1.0/
+ui.speaking	Speaking
+ui.story_campaign	Story Campaign
+ui.subtitle	The Last Whistle
+ui.subtitles	Subtitles
+ui.tap_an_engine_or_a_departure_to_inspect	Tap an engine or a departure to inspect its route.
+ui.text_size	Text size
+ui.the_active_points_lead_to_a_different_station	The active points lead to a different station.
+ui.the_route_has_a_signal_set_to_hold	The route has a signal set to hold.
+ui.these_points_are_locked_until_the_train_has	These points are locked until the train has cleared them.
+ui.turntable_aligning	Trains wait at the rim while the turntable aligns.
+ui.turntable_occupied	The turntable unlocks once the wagon clears the bridge.
+ui.turntable_wait	Aligning
+ui.title	Switchyard Express
+ui.title_logo	Switchyard\nExpress
+ui.title_tagline	THE LAST WHISTLE
+ui.track_restored_all_services_can_now_use_this	Track restored. All services can now use this block.
+ui.train_garage	Train Garage
+ui.unequip	Unequip
+ui.unlock_by_clearing_story_shift_d	Unlock by clearing story shift %s.
+ui.unlocked	Unlocked
+ui.unlocked_s	Unlocked %s
+ui.valley_masthead	WHISTLEWOOD VALLEY RAILWAY
+ui.sound_effects	Sound effects
+ui.voice	Voice
+ui.your_collection_starts_when_you_earn_a_chapter	Your collection starts when you earn a chapter reward or buy a cosmetic.
+ui.resume	Resume
+ui.voice_language	Voice language
+ui.ok	OK
+ui.cancel	Cancel
+ui.rotate_device	Rotate your device to landscape to dispatch trains.
+ui.percent	%s%%
+ui.short_seconds	%ss
+ui.shift_progress	{done} of {total} delivered
+ui.endless_progress	{done} delivered · {points}
+ui.endless_record	Best {points} · {deliveries} · {time} · {streak} safe in a row
+ui.result_summary	{deliveries} · {on_time} on time · {points} · +{reward}
+ui.metric_deliveries	Deliveries
+ui.metric_on_time	On time
+ui.metric_score	Points
+ui.metric_coins	Rail Coins earned
+ui.confirm_purchase	Buy {item} for {price}?
+ui.endless_brief	Keep services moving to build a safety streak. Meet express bonus times for extra points. An emergency stop resets your streak.
+ui.reopening_festival	Heartline Reopening Festival
+ui.festival_conditions	Welcome the festival specials and late-night services to Heartline. Keep a separate festival record.
+ui.endless_details	Best safety streak {streak} · Timetable bonuses {fast} · Efficient routes {efficient}
+ui.recovery_interval	Traffic gap
+ui.traffic_level	Traffic level %s
+ui.bonus_ds	Bonus %s s
+ui.ticket_stops	Service {service} · {stops}
+ui.manifest_cargo	Cargo · {cargo}
+ui.station_mismatch	Arrived at {actual} · Correct stop {expected}
+ui.postbag_photo	The photograph from the postbag
+cargo.sealed_postbag	Sealed postbag
+cargo.fragile_peaches	Fragile crates of peaches
+ui.mastery_protect_peaches	Mastery · Deliver the peach crates with less than {duration} of delay and no emergency braking in transit.
+ui.peaches_safe	The peach crates reached Orchard Landing intact.
+ui.peaches_bruised	The crates arrived. The orchard bonus requires a smooth, punctual delivery.
+ui.occupied_blocks	Occupied blocks · {count}
+ui.manual_signal_for	Manual signal · {time}
+ui.interlock_restored	Interlock restored
+ui.ivy_clock_clue	The Ivy Platform clock still runs. Elio’s initials are engraved beneath its face.
+ui.track_grade	Steep grade · {pace}% speed
+ui.tunnel_section	Twin tunnels
+ui.viaduct_section	Viaduct
+ui.single_section_clear	Clear to enter
+ui.single_section_busy	Reserved by service {service}
+ui.points_ice_countdown	Ice lock · {time}
+ui.snowdrift	Snowdrift
+ui.snowdrift_cleared	The snowplow cleared the upper spur. Passenger services can pass.
+ui.snow_in	Snow in {time}
+ui.avalanche_warning_notice	Avalanche warning. Check the marked blocks and plan a detour.
+ui.tower_panels_lit	Transmitter panels lit · {lit}/{total}
+ui.mastery_mountain_mail	Mastery · Deliver mail 01 via the high pass by {first} and mail 05 via the shelf by {second}.
+ui.mountain_mail_result	Mail routing targets met · {done}/{total}
+ui.throat_occupied	Occupied central approaches · {count}
+ui.express_priority	Priority express {service} · Due in {time}
+ui.mastery_clock_left	Mastery time left · {time}
+ui.mastery_clock_expired	Mastery time expired
+ui.mastery_clock_and_holds	Mastery · Finish within {limit} minutes and keep total holds under {duration}.
+ui.power_in	Power outage in {time}
+ui.clock_met	Finished within the seven-minute target.
+ui.clock_missed	The city shift cleared after the seven-minute target.
+ui.inspection_manual	West signal · Manual block protection
+ui.window_open	Open
+ui.window_closed	Closed
+ui.slate_windows	Platform {platform} · Crew route {crew}
+ui.slate_safety_report	Slate’s safety record · {arrivals} safe arrivals · {brakes} emergency stops
+ui.archive_unlisted	Unlisted Platform
+ui.archive_route_pending	Archive ticket · Second stop unlisted
+ui.archive_route_open	Archive ticket · Missing stop confirmed
+ui.archive_stamp	Clock Archive stamped the ticket. The same train continues to Hidden Platform.
+cargo.clinic_medicine	Urgent medicine for Maplebrook
+cargo.storm_survey	Waterproof Heartline survey case
+ui.rain_flooded	Flooded blocks · {count}
+ui.flood_in	Flooding in {time}
+ui.clinic_priority	Medicine service {service} · Due in {time}
+ui.medicine_arrived	The medicine reached Maplebrook Clinic.
+ui.workshop_needs_water	Fire brigade · Collect water at the hydrant
+ui.workshop_water_filled	Water loaded · Continue to the workshop
+ui.workshop_safe	The workshop is safe. The crew and apprentices are back together.
+ui.lanterns_backup	Power cut · Read the backup block lanterns
+ui.lanterns_manual	West gate · Manual protection
+ui.runaway_marked_siding	Guide the freight past the stripe on Catch Siding
+ui.brake_now	Brake now
+ui.runaway_braking	Brake applied · Catch Siding secured the wheels
+ui.runaway_secured	The freight and its driver are safe at Catch Siding.
+ui.storm_repairs	Storm repairs complete · {done}/{total}
+ui.school_home	School services home · {done}/{total}
+ui.school_reunion	The school trains brought the children home to their families.
+ui.storm_bridge_closes	Bridge closes in {time}
+ui.storm_bridge_closed	Bridge closed · Reopens in {time}
+ui.storm_bridge_clear	Bridge open again
+ui.survey_arrived	The survey case reached High Archive intact.
+cargo.caretaker_survey	Elio’s recovered survey for the caretaker
+cargo.far_hearth_aid	First relief supplies for Far Hearth
+cargo.aunt_wren_passenger	Aunt Wren aboard
+cargo.slate_inspection_case	Slate’s inspection equipment
+ui.heartline_survey_arrived	The caretaker has Elio’s survey.
+ui.heartline_survey_progress	Survey route restored · {done}/{total}
+ui.heartline_lights	Stations lit · {done}/{total}
+ui.heartline_post_clue	Match the marks on the ticket to the station names.
+ui.heartline_ticket_code	Wax seal, then blue ink
+ui.heartline_post_next	Wax Seal stamped the packet. The blue mark points to Blue Stamp.
+ui.heartline_post_complete	The coded route is confirmed.
+ui.heartline_waiting	Far Hearth is waiting for the first supplies.
+ui.heartline_aid_arrived	Relief supplies delivered · Wren is on her way
+ui.heartline_reunited	Elio and Aunt Wren are together again.
+ui.heartline_inspection_pending	Slate’s inspection coach is on the timetable.
+ui.heartline_inspection_arrived	The inspection equipment has arrived.
+ui.heartline_approved	Director Slate has authorized the Heartline to reopen.
+ui.heartline_drainage	Drainage {drain} · Active closures {count}
+ui.heartline_midnight_start	Three stops for the first Midnight Train
+ui.heartline_midnight_progress	Midnight Train at {station} · {done}/{total}
+ui.heartline_festival_arrived	The last train has reached Whistlewood Central.
+ui.speed_half	½×
+ui.speed_normal	1×
+ui.speed_double	2×
+ui.compass_north	N
+ui.finale_location	Whistlewood Central
+ui.skip_scene	Skip scene
+ui.replay_finale	Replay finale
+ui.chapter_scenes	Chapter scenes
+ui.replay_chapter_scene	Replay chapter scene
+chapter.1.clue_title	The Junction Nine Photograph
+chapter.1.clue_note	Two flashes from the abandoned signal point the investigation toward Fogbrook.
+chapter.2.clue_title	Elio’s Letter
+chapter.2.clue_note	Elio sketched the Frostpeak signal tower where the postage should go.
+chapter.3.clue_title	The Frostpeak Signal
+chapter.3.clue_note	The Heartline still lives.
+chapter.4.clue_title	The Second Ledger
+chapter.4.clue_note	After the flood, the clerk kept a record of the route that the official timetable removed.
+chapter.5.clue_title	The Recovered Survey
+chapter.5.clue_note	Elio’s survey marks the far Heartline station open.
+count.points	{n} point
+count.points.plural	{n} points
+count.deliveries	{n} delivery
+count.deliveries.plural	{n} deliveries
+count.coins	{n} Rail Coin
+count.coins.plural	{n} Rail Coins
+count.blocks	{n} block
+count.blocks.plural	{n} blocks
+count.seconds	{n} second
+count.seconds.plural	{n} seconds
+train.mail	Mail
+train.passenger	Passenger
+train.bakery	Bakery
+train.freight	Freight
+train.express	Express
+train.maintenance	Maintenance
+train.snowplow	Snowplow
+train.rescue	Rescue
+train.festival	Festival
+train.midnight	Midnight
+train.runaway	Runaway
+hazard.ducks	Ducks
+hazard.bridge	Bridge
+hazard.fog	Fog
+hazard.rain	Rain
+hazard.snow	Snow
+hazard.avalanche	Avalanche
+hazard.parade	Parade
+hazard.platform	Platform
+hazard.maintenance	Maintenance
+hazard.closure	Closure
+hazard.night	Night
+hazard.flood	Flood
+hazard.power	Power outage
+region.1.place	Whistlewood
+region.2.place	Fogbrook
+region.3.place	Frostpeak
+region.4.place	Brassbell
+region.5.place	Stormwatch
+region.6.place	Heartline
+region.1.title	Welcome to Whistlewood
+region.2.title	The Fogbrook Mystery
+region.3.title	The Frostpeak Passage
+region.4.title	Clockwork City
+region.5.title	The Great Rain
+region.6.title	The Last Whistle
+speaker.w	Aunt Wren
+speaker.p	Pip
+speaker.n	Nix
+speaker.b	Bramble
+speaker.s	Director Slate
+speaker.e	Elio
+ui.workshop	Locomotive Works
+ui.workshop_compact	Workshop
+ui.preview_item	Preview · %s
+ui.reset_preview	Reset view
+ui.purchase	Buy
+ui.confirm_item	Buy %s?
+ui.catalog_group_0	Engines
+ui.catalog_group_1	Wagons
+ui.catalog_group_2	Signals
+ui.catalog_group_3	Decor
+ui.catalog_group_4	Whistles
+ui.catalog_group_5	Hats
+ui.parade_routes	Wait for the direct crossing to reopen and release its signal, or switch the first turnout to the staging bypass.
+ui.engine_parts	Engine parts
+ui.starter_parts	Starter engine parts
+ui.fit_engine_parts	Fit parts
+ui.parts_preview_only	Own this engine to fit parts.
+ui.parts_starter	Starter
+ui.parts_touring	Touring
+ui.parts_festival	Festival
+ui.parts_royal	Royal
+ui.part_chimney	Chimney
+ui.part_chimney_0	Straight
+ui.part_chimney_1	Flared
+ui.part_headlamp	Headlamp
+ui.part_headlamp_0	Round
+ui.part_headlamp_1	Lantern
+ui.part_roof	Cab roof
+ui.part_roof_0	Curved steel
+ui.part_roof_1	Painted crown
+ui.part_front	Pilot
+ui.part_front_0	Step
+ui.part_front_1	Cowcatcher
+ui.part_whistle	Boiler fitting
+ui.part_whistle_0	Whistle
+ui.part_whistle_1	Bell
+ui.part_trim	Trim
+ui.part_trim_0	Brass lining
+ui.part_trim_1	Garland
+ui.parade_staging_busy	Staging · occupied
+ui.parade_staging_free	Staging · clear
+ui.parade_crossing	Duck crossing
+ui.resolution_scale	Resolution Scale
+ui.resolution_scale_help	Changes the 3D board and garage only. 100% uses native resolution.
+ui.signalbox_dialogue	Signal Box Conversation
+ui.replay_conversation	Replay conversation
+ui.feature_deliveries	{done} of {total} local calls
+ui.feature_optional	Optional detour
+ui.feature_next_departure	Next departure
+ui.feature_04_plan	Wake the stationmaster with Central’s first mail delivery.
+ui.feature_04_done	Central’s stationmaster is up and waving.
+ui.feature_05_plan	Send mail, passengers, and goods to their own platforms to open the three sorting hatches.
+ui.feature_05_done	All three sorting hatches are open. Pip is still looking for lunch.
+ui.feature_08_plan	Bring service 02 to Whistlewood, then watch the old lamp at Junction Nine.
+ui.feature_08_done	Junction Nine just flashed twice. Who’s answering?
+ui.feature_11_plan	Give the Silver Express a clear run to Silver Pier. The passengers are bringing model sailboats.
+ui.feature_11_done	The little sailboats are on the water at Silver Pier.
+ui.feature_15_plan	Bring express 02 and mail 04 to Parcel Exchange. Watch for two lamps on the old timetable.
+ui.feature_15_done	Both parcel lamps are lit. Their marks point beyond Ivy Halt.
+ui.feature_25_plan	Bring festival service 06 into Clock Square. A pigeon is guarding the town map.
+ui.feature_25_done	The square’s pigeon has lifted off. There goes Pip’s map.
+ui.feature_29_plan	Bakery 06 opens the bun stall at Central. For a bonus, send it through E/H and watch the oven steam.
+ui.feature_29_done	Central’s bun stall is open.
+ui.feature_29_detour	Clock Lane delivery complete. The baker has a tray of steaming buns.
+ui.feature_34_plan	Get medicine service 02 to Maplebrook Clinic. Watch the clinic window when it arrives.
+ui.feature_34_done	Maplebrook’s curtains are open. The medicine is inside.
+ui.feature_39_plan	Service 01 rings the school bell on pickup and the welcome bell at Home.
+ui.feature_39_done	Both bells rang. The first school carriage is home.
+ui.feature_45_plan	Make the three inspection calls. Optional: send mail 01 through D/E to test the old repeater.
+ui.feature_45_done	All three platforms have Slate’s inspection stamp.
+ui.feature_45_detour	The old repeater answered. Slate added a gold ribbon to the inspection board.
+ui.feature_05_next	Three different cargoes. Three platforms that each have a surprise behind the shutter.
+ui.feature_06_next	Bellflower’s balloon crew borrows the platform between trains. Can you fit the band’s arrival between launches?
+ui.feature_12_next	The bridge opens for boats. Decide whether mail or freight gets the first crossing.
+ui.feature_16_next	The next letter needs two stamps. Take the same engine from Ivy Halt to the lake.
+ui.feature_26_next	One punctual express and a yard full of crates. Decide when to let the freight out.
+ui.feature_30_next	Slate has marked the west signal faulty. Operate the crossing by reading the blocks yourself.
+ui.feature_35_next	The brigade needs a hydrant stop before fighting the workshop fire.
+ui.feature_40_next	Get the survey case over the bridge before it closes and find a way inland for the later trains.
+ui.feature_46_next	The storm has one more front. Mend the drainage spur and get relief through the bridge window.
+ui.save_newer_version	This save needs a newer game version. Open it there to continue saving.
+ui.save_write_failed	Progress could not be saved. Check your available storage.
+ui.save_unreadable	Your progress and backup could not be read. The game has opened a fresh profile.

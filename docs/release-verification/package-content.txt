@@ -1,0 +1,10 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+Packaged directories: [".godot", "art", "audio", "campaign", "licenses", "localization", "progress", "railway", "shell"]
+Application version 0.2.3
+PACKAGE CONTENT 0 issues
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+Packaged directories: [".godot", "art", "audio", "campaign", "licenses", "localization", "progress", "railway", "shell"]
+Application version 0.2.3
+PACKAGE CONTENT 0 issues

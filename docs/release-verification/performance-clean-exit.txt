@@ -1,0 +1,5 @@
+PROFILE NVIDIA GeForce RTX 5050 Laptop GPU · 3.3.0 NVIDIA 617.14 · (1280, 800) · seed 905 · tier 4 · 60s
+PROFILE 3193 frames / 60.1s wall = 53.2 FPS · p50 18.07ms · p95 31.54ms · p99 45.13ms · max 99.11ms
+PROFILE last completed frame at 60.0s · 0.02s until sampling ended
+PROFILE 6 deliveries · 4 peak active trains · 640 peak draw calls · tracked memory 63.8 to 65.3 MiB (peak 65.3 MiB)
+PROFILE (926, 605) yard target · 270 peak sampled visible yard draw calls · 37396 peak sampled yard primitives · 0 peak sampled shadow draws

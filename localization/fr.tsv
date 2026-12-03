@@ -1,0 +1,397 @@
+ui.settings	Paramètres
+ui.continue	Reprendre
+ui.story_campaign	Campagne
+ui.endless_mode	Mode sans fin
+ui.journal	Journal
+ui.begin_dispatch	Commencer le service
+ui.dispatch_compact	Départ
+ui.brake_compact	Frein
+ui.retry	Réessayer
+ui.next_mission	Mission suivante
+ui.credits	Crédits
+ui.main_menu	Menu principal
+ui.owned	Possédé
+ui.cosmetic_shop	Boutique
+ui.shop_compact	Boutique
+ui.equip	Équiper
+ui.locked	Verrouillé
+ui.language	Langue
+ui.back	Retour
+ui.departure_board	Tableau des départs
+ui.departures_compact	Départs
+ui.mission_brief	Consignes
+ui.pause	Pause
+ui.paused	En pause
+ui.achievement_count	{unlocked} distinctions sur {total}
+ui.settings_reading	Langue et accessibilité
+ui.settings_audio	Réglages du son
+ui.journal_chapter_scenes_unlock	Terminez un chapitre pour ajouter sa scène au journal.
+ui.journal_first_entry	Terminez votre premier service pour ouvrir le journal.
+ui.journal_entries	Notes de service
+ui.credits_sources	Musique, sons et ressources
+ui.hint	Indice
+ui.skip	Passer
+ui.train_garage	Garage ferroviaire
+ui.achievements	Succès
+ui.master_volume	Volume général
+ui.music	Musique
+ui.voice	Voix
+ui.effects	Effets
+ui.subtitles	Sous-titres
+ui.high_contrast	Contraste élevé
+ui.reduced_motion	Mouvements réduits
+ui.relaxed_timing	Délais souples
+ui.20_rail_coins_earned	20 pièces ferroviaires gagnées
+ui.a_flat_bar_holds_the_train_a_chevron	La barre arrête le train. Le chevron l’autorise à avancer si le canton est libre.
+ui.a_temporary_closure_blocks_this_route	Une fermeture temporaire bloque cet itinéraire.
+ui.ad_unavailable	Publicité indisponible
+ui.add_to_favorites	Ajouter aux favoris
+ui.added_to_your_garage	Ajouté à votre garage.
+ui.an_original_railway_story_set_in_whistlewood_valley	Une histoire ferroviaire miniature originale dans la vallée de Whistlewood. Jeu créé avec Godot et Blender.
+ui.another_train_occupies_the_route	Un autre train occupe cet itinéraire.
+ui.begin_story	Commencer l’histoire
+ui.brief	Consignes
+ui.buy_for_s	Acheter · %s
+ui.chapter_d	Chapitre %s
+ui.clear_the_first_two_story_shifts_to_unlock	Terminez les deux premiers services de l’histoire pour débloquer le mode sans fin.
+ui.compare_the_route_preview_with_the_first_station	Comparez l’itinéraire prévu au premier arrêt indiqué sur le billet.
+ui.confirm	Confirmation
+ui.d_of_3_stars	%s étoiles sur %s
+ui.due_ds	Délai %s s
+ui.emergency	Frein d’urgence
+ui.emergency_brake_applied	Frein d’urgence actionné.
+ui.emergency_ds	Frein %s s
+ui.end_shift	Terminer le service
+ui.endless_shift	Service sans fin
+ui.english_character_voices_were_designed_and_synthesized_with	Les voix anglaises ont été créées avec Qwen3-TTS. Les bruitages ferroviaires et d’interface proviennent d’enregistrements sous licence crédités ci-dessous.
+ui.equipped	Équipé
+ui.favorite	Favori
+ui.follow_service_s_to_s_adjust_any_gold	Menez le train %s jusqu’à %s. Réglez les aiguillages dorés sur son trajet.
+ui.keyboard_shortcuts	Raccourcis clavier
+ui.key_play	Démarrer, mettre en pause ou reprendre
+ui.key_emergency	Frein d’urgence
+ui.key_hint	Afficher un indice
+ui.key_slow	Demi-vitesse
+ui.key_normal	Vitesse normale
+ui.key_fast	Vitesse double
+ui.key_point	Aiguillage {n}
+ui.key_signal	Signal {n}
+ui.key_space	Espace
+ui.key_show_labels	Afficher les touches sur le plateau
+ui.key_restore	Rétablir les touches par défaut
+ui.key_instructions	Sélectionnez une action pour changer sa touche. Si la touche est déjà utilisée, les deux actions échangent leurs touches. Échap met toujours la circulation en pause.
+ui.key_binding	{action} · {key}
+ui.key_capture	Appuyez sur une touche pour « {action} ». Appuyez sur Échap pour annuler.
+ui.key_invalid	Appuyez sur une lettre, un chiffre de la rangée supérieure ou Espace, sans autre touche. Appuyez sur Échap pour annuler.
+ui.key_save_failed	Impossible d’enregistrer les touches. Réessayez.
+ui.mastery_avoid_emergency_and_keep_total_holds_under	Maîtrise · N’utilisez pas le frein d’urgence et limitez l’attente à {duration}.
+ui.mastery_challenge_available_on_replay	Défi de maîtrise disponible en rejouant
+ui.mastery_challenge_complete	Défi de maîtrise réussi
+ui.mastery_finish_within_d_seconds	Maîtrise · Terminez en moins de {duration}.
+ui.mastery_keep_total_signal_and_track_holds_under	Maîtrise · Gardez les attentes aux signaux et sur les voies sous {duration}.
+ui.mastery_repair_d_blocks_without_using_emergency	Maîtrise · Réparez {blocks} sans utiliser le frein d’urgence.
+ui.mastery_stop_the_freight_with_one_well_timed	Maîtrise · Arrêtez le train de marchandises avec un seul freinage d’urgence au bon moment.
+ui.next	Suite
+ui.opening_services	Premiers départs
+ui.optional_ad_20_rail_coins	Publicité facultative · 20 pièces
+ui.play_voice	Écouter
+ui.progress_and_settings_are_saved_on_this_device	La progression et les paramètres sont enregistrés sur cet appareil. Le jeu autonome ne transmet aucune donnée de joueur.
+ui.remove_favorite	Retirer des favoris
+ui.repair	RÉPARATION
+ui.reset_all_progress_and_settings_on_this_device	Réinitialiser la progression et les paramètres sur cet appareil ?
+ui.reset_local_progress	Réinitialiser la progression
+ui.reset_view	Cadrer le réseau
+ui.zoom_in	Zoom avant
+ui.zoom_out	Zoom arrière
+ui.rotate_left	Tourner à gauche
+ui.rotate_right	Tourner à droite
+ui.restart	Recommencer
+ui.review_the_departure_board_and_try_again	Consultez le tableau des départs, puis réessayez.
+ui.reward_for_completing_chapter_d	Récompense de fin du chapitre %s.
+ui.route_aligned_with_the_next_station	L’itinéraire mène au prochain arrêt.
+ui.running	En route
+ui.s_rail_district	Secteur ferroviaire de %s
+ui.s_s	%s  %s
+ui.save_storage_needs_attention_recovered_progress_is_shown	Problème de sauvegarde. La progression récupérée s’affiche lorsqu’elle est disponible.
+ui.service_s_arrived_at_s	Le train %s est arrivé à %s.
+ui.service_s_s	Train %s. %s
+ui.set_the_points_during_planning_then_begin_the	Réglez les aiguillages avant de démarrer le service.
+ui.shift_complete	Service terminé
+ui.shift_ended	Fin du service
+ui.shift_paused_you_can_set_points_and_signals	Service en pause. Vous pouvez régler les aiguillages et les signaux.
+ui.shift_report	Bilan du service
+ui.signal_released	Signal ouvert.
+ui.signal_set_to_hold	Signal fermé.
+ui.skip_voice	Passer les voix
+ui.soundtrack	Bande originale
+ui.soundtrack_attribution	Abstraction · Tallbeard Studios\nCreative Commons CC0 1.0 · creativecommons.org/publicdomain/zero/1.0/
+ui.speaking	Au micro
+ui.subtitle	Le dernier sifflet
+ui.tap_an_engine_or_a_departure_to_inspect	Sélectionnez une locomotive ou un départ pour afficher son itinéraire.
+ui.text_size	Taille du texte
+ui.the_active_points_lead_to_a_different_station	Les aiguillages mènent à un autre arrêt.
+ui.the_route_has_a_signal_set_to_hold	Un signal est fermé sur cet itinéraire.
+ui.these_points_are_locked_until_the_train_has	Ces aiguillages restent verrouillés jusqu’au passage du train.
+ui.turntable_aligning	Les trains attendent au bord du pont tournant pendant son alignement.
+ui.turntable_occupied	Le pont tournant se déverrouille après le passage du wagon.
+ui.turntable_wait	Alignement
+mission.27.title	Le grand pont tournant
+mission.27.brief	Touchez le pont tournant pour choisir une sortie avant l’arrivée du train. Attendez le passage du wagon avant de le faire pivoter à nouveau.
+mission.27.station.U	Rotonde du Nord
+mission.27.station.M	Hôtel de ville
+mission.27.station.L	Halle aux caisses
+mission.28.title	Pagaille au marché de nuit
+mission.28.brief	Surveillez les avis de fermeture du Marché aux lanternes et de la Galerie des épices. Faites entrer les trains de voyageurs quand les quais se libèrent.
+mission.28.station.U	Marché aux lanternes
+mission.28.station.M	Galerie des épices
+mission.28.station.L	Porte du Sud
+ui.title	Switchyard Express
+ui.title_logo	Switchyard\nExpress
+ui.title_tagline	LE DERNIER SIFFLET
+ui.track_restored_all_services_can_now_use_this	Voie réparée. Tous les trains peuvent emprunter ce canton.
+ui.unequip	Retirer
+ui.unlock_by_clearing_story_shift_d	Terminez le service %s de l’histoire pour débloquer cette carte.
+ui.unlocked	Débloqué
+ui.unlocked_s	Débloqué : %s
+ui.valley_masthead	CHEMIN DE FER DE LA VALLÉE DE WHISTLEWOOD
+ui.sound_effects	Effets sonores
+ui.your_collection_starts_when_you_earn_a_chapter	Terminez un chapitre ou achetez un élément décoratif pour commencer votre collection.
+ui.resume	Reprendre
+ui.voice_language	Langue des voix
+ui.ok	OK
+ui.cancel	Annuler
+ui.rotate_device	Tournez votre appareil en mode paysage pour aiguiller les trains.
+ui.percent	%s %%
+ui.short_seconds	%s s
+ui.shift_progress	{done} sur {total} livrés
+ui.endless_progress	{done} livrés · {points}
+ui.endless_record	Record : {points} · {deliveries} · {time} · {streak} livraisons sûres de suite
+ui.result_summary	{deliveries} · {on_time} à l’heure · {points} · +{reward}
+ui.metric_deliveries	Livraisons
+ui.metric_on_time	À l’heure
+ui.metric_score	Points
+ui.metric_coins	Pièces Rail gagnées
+ui.confirm_purchase	Acheter {item} pour {price} ?
+ui.endless_brief	Enchaînez les livraisons sûres. Respectez les horaires des express pour marquer plus de points. Un arrêt d’urgence interrompt la série.
+ui.reopening_festival	Festival de réouverture de Heartline
+ui.festival_conditions	Accueillez les trains du festival et les services de nuit à Heartline. Le festival a son propre record.
+ui.endless_details	Record de sécurité {streak} · Bonus horaires {fast} · Itinéraires efficaces {efficient}
+ui.recovery_interval	Pause du trafic
+ui.traffic_level	Niveau de trafic %s
+ui.bonus_ds	Bonus %s s
+ui.ticket_stops	Service {service} · {stops}
+ui.manifest_cargo	Chargement · {cargo}
+ui.station_mismatch	Arrivée à {actual} · Arrêt attendu {expected}
+ui.postbag_photo	La photo de la sacoche postale
+cargo.sealed_postbag	Sacoche postale scellée
+cargo.fragile_peaches	Cagettes de pêches fragiles
+ui.mastery_protect_peaches	Maîtrise · Livrez les pêches avec moins de {duration} de retard et sans freinage d’urgence en route.
+ui.peaches_safe	Les cagettes sont arrivées intactes au débarcadère du verger.
+ui.peaches_bruised	Les cagettes sont arrivées. Le bonus exige une livraison sans à-coups et à l’heure.
+ui.occupied_blocks	Cantons occupés · {count}
+ui.manual_signal_for	Signal manuel · {time}
+ui.interlock_restored	Enclenchement rétabli
+ui.ivy_clock_clue	L’horloge du quai du Lierre tourne encore. Les initiales d’Elio sont gravées sous son cadran.
+ui.track_grade	Forte pente · {pace} % de vitesse
+ui.tunnel_section	Tunnels jumeaux
+ui.viaduct_section	Viaduc
+ui.single_section_clear	Entrée libre
+ui.single_section_busy	Réservé au service {service}
+ui.points_ice_countdown	Aiguille gelée · {time}
+ui.snowdrift	Congère
+ui.snowdrift_cleared	Le chasse-neige a dégagé la voie haute. Les trains de voyageurs peuvent passer.
+ui.snow_in	Neige dans {time}
+ui.avalanche_warning_notice	Alerte avalanche. Repérez les cantons signalés et prévoyez un détour.
+ui.tower_panels_lit	Panneaux de l’émetteur allumés · {lit}/{total}
+ui.mastery_mountain_mail	Maîtrise · Livrez le courrier 01 par le col avant {first} et le courrier 05 par la corniche avant {second}.
+ui.mountain_mail_result	Objectifs de routage postal atteints · {done}/{total}
+ui.throat_occupied	Accès centraux occupés · {count}
+ui.express_priority	Express prioritaire {service} · Délai {time}
+ui.mastery_clock_left	Temps restant pour la maîtrise · {time}
+ui.mastery_clock_expired	Temps de maîtrise écoulé
+ui.mastery_clock_and_holds	Maîtrise · Terminez en {limit} minutes et limitez les attentes à moins de {duration}.
+ui.power_in	Coupure dans {time}
+ui.clock_met	Service terminé dans les sept minutes.
+ui.clock_missed	Service terminé après les sept minutes imparties.
+ui.inspection_manual	Signal ouest · Protection manuelle
+ui.window_open	Ouvert
+ui.window_closed	Fermé
+ui.slate_windows	Quai {platform} · Voie de travaux {crew}
+ui.slate_safety_report	Bilan de Slate · {arrivals} arrivées sûres · {brakes} arrêts d’urgence
+ui.archive_unlisted	Quai non répertorié
+ui.archive_route_pending	Billet d’archives · Second arrêt non répertorié
+ui.archive_route_open	Billet d’archives · Arrêt manquant confirmé
+ui.archive_stamp	Les archives ont tamponné le billet. Le même train poursuit vers le quai caché.
+cargo.clinic_medicine	Médicaments urgents pour Maplebrook
+cargo.storm_survey	Mallette étanche des plans de la Heartline
+ui.rain_flooded	Cantons inondés · {count}
+ui.flood_in	Inondation dans {time}
+ui.clinic_priority	Train médical {service} · Délai {time}
+ui.medicine_arrived	Les médicaments sont arrivés à la clinique de Maplebrook.
+ui.workshop_needs_water	Pompiers · Prenez de l’eau à la borne
+ui.workshop_water_filled	Eau chargée · Continuez vers l’atelier
+ui.workshop_safe	L’atelier est hors de danger. L’équipe et les apprentis sont réunis.
+ui.lanterns_backup	Coupure · Consultez les lanternes de secours
+ui.lanterns_manual	Porte ouest · Protection manuelle
+ui.runaway_marked_siding	Guidez le fret au-delà du repère sur la voie d’arrêt
+ui.brake_now	Freinez maintenant
+ui.runaway_braking	Freinage lancé · La voie d’arrêt retient les roues
+ui.runaway_secured	Le train de marchandises et son conducteur sont en sécurité.
+ui.storm_repairs	Réparations après la tempête · {done}/{total}
+ui.school_home	Trains scolaires à destination · {done}/{total}
+ui.school_reunion	Les trains scolaires ont ramené les enfants à leurs familles.
+ui.storm_bridge_closes	Fermeture du pont dans {time}
+ui.storm_bridge_closed	Pont fermé · Réouverture dans {time}
+ui.storm_bridge_clear	Le pont est de nouveau ouvert
+ui.survey_arrived	La mallette des plans est arrivée intacte aux Archives hautes.
+cargo.caretaker_survey	Plan retrouvé d’Elio pour le gardien
+cargo.far_hearth_aid	Premiers secours pour Far Hearth
+cargo.aunt_wren_passenger	Tante Wren est à bord
+cargo.slate_inspection_case	Matériel d’inspection de Slate
+ui.heartline_survey_arrived	Le gardien a reçu le plan d’Elio.
+ui.heartline_survey_progress	Voie du plan remise en service · {done}/{total}
+ui.heartline_lights	Gares éclairées · {done}/{total}
+ui.heartline_post_clue	Associez les marques du billet aux noms des gares.
+ui.heartline_ticket_code	Sceau de cire, puis encre bleue
+ui.heartline_post_next	Sceau de Cire a tamponné le colis. La marque bleue indique Tampon Bleu.
+ui.heartline_post_complete	L’itinéraire codé est confirmé.
+ui.heartline_waiting	Far Hearth attend le premier convoi de secours.
+ui.heartline_aid_arrived	Secours livrés · Wren est en route
+ui.heartline_reunited	Elio et tante Wren sont de nouveau réunis.
+ui.heartline_inspection_pending	Le train d’inspection de Slate figure au tableau.
+ui.heartline_inspection_arrived	Le matériel d’inspection est arrivé.
+ui.heartline_approved	Le directeur Slate a autorisé la réouverture de la Heartline.
+ui.heartline_drainage	Drainage {drain} · Fermetures actives {count}
+ui.heartline_midnight_start	Trois arrêts pour le premier train de minuit
+ui.heartline_midnight_progress	Train de minuit à {station} · {done}/{total}
+ui.heartline_festival_arrived	Le dernier train est arrivé à Whistlewood Central.
+ui.speed_half	½×
+ui.speed_normal	1×
+ui.speed_double	2×
+ui.compass_north	N
+ui.finale_location	Gare centrale de Whistlewood
+ui.skip_scene	Passer la scène
+ui.replay_finale	Revoir le final
+ui.chapter_scenes	Scènes des chapitres
+ui.replay_chapter_scene	Revoir la scène du chapitre
+chapter.1.clue_title	La photo de la bifurcation n° 9
+chapter.1.clue_note	Deux éclats du signal abandonné orientent l’enquête vers Fogbrook.
+chapter.2.clue_title	La lettre d’Elio
+chapter.2.clue_note	Elio a dessiné la tour de signalisation de Frostpeak à la place du timbre.
+chapter.3.clue_title	Le signal de Frostpeak
+chapter.3.clue_note	La Heartline est toujours en vie.
+chapter.4.clue_title	Le second registre
+chapter.4.clue_note	Après la crue, le greffier a gardé une trace du trajet effacé de l’horaire officiel.
+chapter.5.clue_title	Le relevé retrouvé
+chapter.5.clue_note	Le relevé d’Elio indique que la gare lointaine de la Heartline est ouverte.
+dialogue.08_3	Cette ligne est déserte depuis des années. Alors, qui vient de siffler ?
+dialogue.08_4	Demain, je suivrai le vieux wagon postal jusqu’à Fogbrook. Quelqu’un sur la ligne voulait qu’on l’entende.
+dialogue.08_5	Laisse la photo là où le soleil du matin l’éclairera. Je veux qu’on voie à qui appartenait le chemin de fer que nous laissons derrière nous.
+dialogue.16_3	Il a disparu il y a six mois en cherchant la Heartline. Je lui avais dit que ça pouvait attendre le matin.
+dialogue.16_4	Le reçu porte ses anciennes initiales. Il a dessiné la tour de Frostpeak à la place du timbre.
+dialogue.16_5	Ce sifflement venait des hauteurs. Si on le suit, prends des gants, du thé chaud et assez d’huile pour éclairer le retour.
+dialogue.24_3	La Heartline est toujours en vie. Voilà tout le message, même le double signal à la fin.
+dialogue.24_4	Elio signait ses notes de deux coups. Il nous faut les anciens registres de la ville.
+dialogue.24_5	Ici, quelqu’un a sauvé une ligne entière dans un registre de signaux. Voyons ce que la ville a gardé dans ses plans.
+dialogue.32_3	Je reconnais cette écriture. C’est celle du greffier qui tenait un second registre après les inondations.
+dialogue.32_4	Voilà. Ils ont fermé la ligne parce que la vallée avait perdu contact avec la gare lointaine. Les rails allaient bien jusque-là.
+dialogue.32_5	Le rail nous a menés jusqu’ici. Quand la pluie viendra, je répondrai à tous les signaux dont vous aurez besoin.
+dialogue.40_3	L’étui de la carte est sec. Le loquet à ressort n’a même pas bougé. Je devrais remercier le greffier qui l’a emballé.
+dialogue.40_4	C’est le relevé complet de la Heartline, fait par Elio. La gare lointaine est marquée ouverte. On va le retrouver.
+dialogue.40_5	La pluie a effacé la moitié du nom sur cette vieille enseigne. Mais la première lettre est encore là. Demain, on trouvera le reste.
+count.points	{n} point
+count.points.plural	{n} points
+count.deliveries	{n} livraison
+count.deliveries.plural	{n} livraisons
+count.coins	{n} pièce ferroviaire
+count.coins.plural	{n} pièces ferroviaires
+count.blocks	{n} canton
+count.blocks.plural	{n} cantons
+count.seconds	{n} seconde
+count.seconds.plural	{n} secondes
+train.mail	Courrier
+train.passenger	Voyageurs
+train.bakery	Boulangerie
+train.freight	Marchandises
+train.express	Express
+train.maintenance	Entretien
+train.snowplow	Chasse-neige
+train.rescue	Secours
+train.festival	Fête
+train.midnight	Minuit
+train.runaway	Emballement
+hazard.ducks	Canards
+hazard.bridge	Pont
+hazard.fog	Brouillard
+hazard.rain	Pluie
+hazard.snow	Neige
+hazard.avalanche	Avalanche
+hazard.parade	Défilé
+hazard.platform	Quai
+hazard.maintenance	Travaux
+hazard.closure	Fermeture
+hazard.night	Nuit
+hazard.flood	Inondation
+hazard.power	Panne de courant
+region.1.title	Bienvenue à Whistlewood
+region.2.title	Le mystère de Fogbrook
+region.3.title	Le passage de Frostpeak
+region.4.title	La ville des horloges
+region.5.title	Les grandes pluies
+region.6.title	Le dernier sifflet
+speaker.w	Tante Wren
+speaker.s	Directeur Slate
+cosmetic.category.locomotives	Locomotives
+cosmetic.category.wagons	Wagons
+cosmetic.category.signals	Signaux
+cosmetic.category.stations	Décor de gare
+cosmetic.category.whistles	Effets de sifflet
+cosmetic.category.hats	Coiffes
+cosmetic.item.0_0	Express aux fraises
+achievement.first.title	Premier service
+achievement.first.description	Terminez votre premier service de l’histoire.
+failure.wrong_station.title	Mauvais quai
+failure.wrong_station.hint	Comparez le prochain arrêt du billet avec l’itinéraire surligné avant d’ouvrir le signal.
+failure.deadline.title	Délai de livraison dépassé
+failure.deadline.hint	Préparez le trajet de l’express ou des secours avant le départ. Maintenez le train lent hors du canton commun.
+failure.duck_collision.title	Un train a heurté les canards
+failure.duck_collision.hint	Gardez le signal fermé jusqu’à ce que les canards aient traversé, ou empruntez la déviation.
+ui.duck_route_warning	Des canards sur la voie. Gardez le signal fermé.
+failure.collision.title	Conflit à un croisement mal protégé
+failure.collision.hint	La panne neutralise la protection. Gardez le signal fermé jusqu’à ce que le canton se libère.
+failure.runaway.title	Le train s’est emballé jusqu’au bout de la voie de secours
+failure.runaway.hint	Dirigez le train vers la voie de secours. Freinez lorsqu’il en atteint la moitié.
+failure.dead_end.title	Le train a atteint le bout de la ligne
+failure.dead_end.hint	Vérifiez la voie avant de laisser partir le train.
+mission.01.title	Le premier sifflet
+mission.01.brief	Vérifiez que l’aiguillage mène à la poste. Une fois le train postal passé, orientez l’aiguillage vers Bellflower pour le train de voyageurs.
+mission.01.station.U	Bureau de poste
+mission.01.station.L	Bellflower
+mission.02.title	L’express du petit déjeuner
+endless.1.title	Boucle de Whistlewood
+endless.2.title	Crépuscule à Fogbrook
+endless.3.title	Traversée de Frostpeak
+endless.4.title	Heure de pointe à Brassbell
+endless.5.title	Heartline à la nuit tombée
+dialogue.01_1	Un petit aiguillage et un petit train. Qu’est-ce qui pourrait mal tourner ?
+dialogue.01_2	Oriente d’abord l’aiguillage vers la poste. Je vais essayer le sifflet. À l’intérieur.
+dialogue.01_3	Le courrier est arrivé. Les voyageurs aussi. Et les poules à trois villages d’ici sont réveillées.
+dialogue.01_4	J’ai appris deux choses aujourd’hui. Une flèche dorée indique le trajet, et même un petit sifflet peut faire beaucoup de bruit.
+dialogue.01_5	Avant l’ouverture de la boulangerie, avant le passage des laitiers, la vallée s’éveille au son de notre sifflet. Bonjour, chef de circulation.
+dialogue.01_6	Touche l’aiguillage ou appuie sur D pour l’orienter. La flèche indique le trajet du prochain train.
+dialogue.01_7	Prends le temps de régler l’aiguillage. L’horloge ne démarre que lorsque tu lances le service.
+ui.chapter_rewards	Récompenses du chapitre · {items}
+ui.workshop	Atelier des locomotives
+ui.workshop_compact	Atelier
+ui.preview_item	Aperçu · %s
+ui.reset_preview	Réinitialiser la vue
+ui.purchase	Acheter
+ui.confirm_item	Acheter %s ?
+ui.catalog_group_0	Machines
+ui.catalog_group_1	Wagons
+ui.catalog_group_2	Signaux
+ui.catalog_group_3	Décor
+ui.catalog_group_4	Sifflets
+ui.catalog_group_5	Coiffes
+ui.signalbox_dialogue	Conversation du poste d’aiguillage
+ui.replay_conversation	Rejouer la conversation

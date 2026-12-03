@@ -1,0 +1,49 @@
+# Mission | Service | Stop | Station response | Delivery receipt
+01 | 01 | U | parcels | The Post Office opens the morning mail desk.
+02 | 01 | U | produce | The baker has enough strawberries for the first pies.
+03 | 01 | U | visitors | Families reach the pond after the ducklings cross.
+04 | 01 | M | parcels | Central has its morning post. The stationmaster is back on duty.
+05 | 03 | L | supplies | The goods crew can unload their crates at the right platform.
+06 | 01 | U | festival | The band's luggage is in. The Bellflower festival can begin.
+07 | 01 | M | parcels | The old sorting office takes custody of the sealed postbag.
+08 | 02 | M | lanterns | Night supplies reach the Whistlewood watch.
+09 | 02 | U | visitors | The lake keeper meets the passengers safely through the mist.
+10 | 01 | U | produce | The orchard's peaches reach the landing.
+11 | 02 | M | visitors | The express brings its passengers to Silver Pier.
+12 | 03 | U | supplies | The bridge crew can unload the freight at the landing.
+13 | 02 | U | parcels | The first letter arrives at the recovered Ivy platform.
+14 | 03 | L | tools | The repair crew has the equipment at West Shed.
+15 | 02 | U | parcels | The late exchange receives its express parcels.
+16 | 01 | M | parcels | The second stamp confirms the lake station received Elio's letter.
+17 | 01 | M | supplies | The summit crew can unload its heavy supplies.
+18 | 02 | L | visitors | The tunnel crew brings a full carriage through the south portal.
+19 | 02 | U | visitors | The upper village has its first passenger service after the snow.
+20 | 02 | M | visitors | Travelers reach the ski lodge despite the frozen points.
+21 | 02 | M | supplies | The mountain clinic has its medicine.
+22 | 04 | M | tools | A rescue delivery reaches the weather station behind the slope.
+23 | 02 | L | visitors | The express makes the west bank across the shared viaduct.
+24 | 01 | M | lanterns | The tower crew has the batteries for the old transmitter.
+25 | 06 | U | festival | The opening festival train reaches Clock Square.
+26 | 01 | M | supplies | The merchants receive the loaded freight at the terminal.
+27 | 05 | U | tools | The roundhouse crew receives its tools for the next inspection.
+28 | 01 | U | festival | The first visitors reach Lantern Market between closures.
+29 | 06 | M | produce | Central's bakery delivery fits into the city rush.
+30 | 02 | M | parcels | The inspection crew receives its paperwork at the bay.
+31 | 05 | U | supplies | Town Hall can unload while the arcade has a separate window.
+32 | 01 | M | lanterns | The stamped mail reaches the hidden archive platform.
+33 | 03 | M | supplies | Relief supplies reach high ground before the town needs them.
+34 | 02 | M | supplies | Maplebrook's clinic receives the medicine case.
+35 | 02 | M | tools | The workshop can reopen after the brigade's second call.
+36 | 04 | M | lanterns | The power crew receives equipment at the workshop.
+37 | 02 | L | tools | The workshop can recover the secured freight from the siding.
+38 | 03 | U | supplies | The north repair crew can unload relief beyond the break.
+39 | 01 | M | visitors | The first school carriage brings the children home.
+40 | 01 | U | parcels | The survey case reaches High Archive before the crossing closes.
+41 | 01 | M | parcels | The caretaker receives the survey of the reopened line.
+42 | 01 | L | lanterns | The tender reaches Battery Depot and all three platforms are lit.
+43 | 01 | M | parcels | The first coded packet earns its blue stamp.
+44 | 03 | U | visitors | Wren reaches Far Hearth after the relief train.
+45 | 04 | U | tools | Slate's inspection equipment reaches Upper Promenade.
+46 | 06 | M | tools | The second work crew reaches the clinic by the inland route.
+47 | 01 | L | lanterns | The Midnight Train lights the last commemorative stop.
+48 | 03 | L | festival | The first festival train reaches Whistlewood Central.

@@ -1,0 +1,7 @@
+.godot/
+.gdskills/
+.scratch/
+release/*
+!release/.gdignore
+*.tmp
+__pycache__/

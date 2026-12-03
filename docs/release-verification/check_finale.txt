@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+CHAPTERS checked 5 first-clear scenes, journal replays, and compact RTL
+FESTIVAL RECORD 35 safe, 6955 points in 386.4s
+FINALE 0 failures; final route 304.3s; 24 services

@@ -1,0 +1,15 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+CONTROLS shift 01 1/1 commands, 3 stars
+CONTROLS shift 08 30/30 commands, 3 stars
+CONTROLS shift 13 12/12 commands, 3 stars
+CONTROLS shift 16 23/23 commands, 3 stars
+CONTROLS shift 18 26/26 commands, 3 stars
+CONTROLS shift 24 16/16 commands, 3 stars
+CONTROLS shift 27 52/52 commands, 3 stars
+CONTROLS shift 32 21/21 commands, 3 stars
+CONTROLS shift 37 11/11 commands, 3 stars
+CONTROLS shift 40 26/26 commands, 3 stars
+CONTROLS shift 46 40/40 commands, 3 stars
+CONTROLS shift 48 9/9 commands, 3 stars
+CONTROLS 12 missions, 0 failures; accelerated reference clock, actual input handlers

@@ -1,0 +1,1193 @@
+ui.ambience_volume	صدای محیط
+ui.interface_volume	صدای رابط کاربری
+ui.endless_whistlewood	از حلقهٔ بالایی برای پست استفاده کنید و مسیر بازار روستا را برای قطار باری باز نگه دارید.
+ui.endless_fogbrook	در مه از بلیت‌های اعزام کمک بگیرید. هنگام بسته‌شدن بارانداز، چراغستان و اسکلهٔ چوب همچنان قابل استفاده‌اند.
+ui.endless_frostpeak	پیش از ورود قطار از روبه‌رو، صبر کنید تا تونل خالی شود. با بازگشت تودهٔ برف، اول برف‌روب را بفرستید.
+ui.endless_brassbell	ورود مسافران را با نوبت‌های بسته‌شدن سکو هماهنگ کنید و مسیر سریع‌السیر را از پیش باز بگذارید.
+ui.endless_heartline	بعضی قطارها پس از سکوی اول به راهشان ادامه می‌دهند. از پیش توقف‌های دوم و سومشان را بررسی کنید.
+ui.endless_festival	در فاصلهٔ سرویس‌های بلندتر یادبود و بالا رفتن پل، سرویس‌های محلی را ادامه دهید.
+ui.endless_recovery_clock	فرصت استراحت تا {time} دیگر تمام می‌شود
+ui.failure_map	نقشهٔ خط با علامت ایست در محل توقف سرویس ناموفق
+ui.locomotive_build_use	مدل قطارهای پست · رنگ روی همهٔ لوکوموتیوها
+mission.01.delivery	ادارهٔ پست با رسیدن نامه‌ها پیشخوان صبح را باز می‌کند.
+mission.02.delivery	توت‌فرنگی اولین شیرینی‌ها به نانوا رسید.
+mission.03.delivery	پس از عبور جوجه‌اردک‌ها، خانواده‌ها به برکه رسیدند.
+mission.04.delivery	پست صبح به ایستگاه مرکزی رسید و رئیس ایستگاه به سر کار برگشت.
+mission.05.delivery	خدمهٔ باربری می‌توانند جعبه‌ها را در سکوی درست تخلیه کنند.
+mission.06.delivery	وسایل گروه موسیقی رسید و جشن بلفلاور می‌تواند آغاز شود.
+mission.07.delivery	دفتر قدیمی مرتب‌سازی، کیسهٔ مهروموم‌شدهٔ پست را تحویل گرفت.
+mission.08.delivery	تدارکات شب به نگهبان‌های ویسل‌وود رسید.
+mission.09.delivery	دریاچه‌بان مسافرانی را که از مه گذشته‌اند، تحویل گرفت.
+mission.10.delivery	هلوهای باغ به بارانداز رسیدند.
+mission.11.delivery	قطار سریع‌السیر مسافرانش را به اسکلهٔ سیلور رساند.
+mission.12.delivery	خدمهٔ پل می‌توانند بار را در بارانداز تخلیه کنند.
+mission.13.delivery	اولین نامه به سکوی بازگشایی‌شدهٔ آیوی رسید.
+mission.14.delivery	تجهیزات گروه تعمیرات به سولهٔ غرب رسید.
+mission.15.delivery	بسته‌های فوری به مرکز مبادلهٔ شبانه رسیدند.
+mission.16.delivery	مهر دوم تأیید کرد که نامهٔ الیو به ایستگاه دریاچه رسیده است.
+mission.17.delivery	خدمهٔ قله می‌توانند تدارکات سنگین را تخلیه کنند.
+mission.18.delivery	خدمهٔ تونل یک واگن پر از مسافر را از دهانهٔ جنوبی عبور دادند.
+mission.19.delivery	اولین قطار مسافری پس از برف به روستای بالا رسید.
+mission.20.delivery	مسافران با وجود سوزن‌های یخ‌زده به اقامتگاه اسکی رسیدند.
+mission.21.delivery	دارو به درمانگاه کوهستان رسید.
+mission.22.delivery	محمولهٔ امدادی به ایستگاه هواشناسی پشت دامنه رسید.
+mission.23.delivery	سریع‌السیر از پل مشترک گذشت و به کرانهٔ غربی رسید.
+mission.24.delivery	باتری‌های فرستندهٔ قدیمی به خدمهٔ برج رسیدند.
+mission.25.delivery	اولین قطار جشن به میدان ساعت رسید.
+mission.26.delivery	بازرگانان بار را در پایانه تحویل گرفتند.
+mission.27.delivery	ابزار بازرسی بعدی به خدمهٔ تعمیرگاه گرد رسید.
+mission.28.delivery	اولین بازدیدکنندگان بین دو نوبت بسته‌شدن به بازار فانوس رسیدند.
+mission.29.delivery	بار نانوایی در میان شلوغی شهر به ایستگاه مرکزی رسید.
+mission.30.delivery	مدارک بازرسی به خدمهٔ سکوی بازرسی رسیدند.
+mission.31.delivery	تالار شهر می‌تواند در بازهٔ مجزای گذرگاه بارش را تخلیه کند.
+mission.32.delivery	پست مهرشده به سکوی پنهان بایگانی رسید.
+mission.33.delivery	تدارکات امدادی به بخش مرتفع شهر رسیدند.
+mission.34.delivery	درمانگاه میپل‌بروک بستهٔ دارو را تحویل گرفت.
+mission.35.delivery	پس از توقف دوم گروه آتش‌نشانی، کارگاه می‌تواند دوباره باز شود.
+mission.36.delivery	تجهیزات به گروه برق در کارگاه رسید.
+mission.37.delivery	کارگاه می‌تواند قطار باری مهارشده را از خط فرعی خارج کند.
+mission.38.delivery	گروه تعمیرات شمال می‌تواند تدارکات را پس از محل خرابی تخلیه کند.
+mission.39.delivery	اولین واگن مدرسه بچه‌ها را به خانه رساند.
+mission.40.delivery	کیف نقشه‌برداری پیش از بسته‌شدن گذرگاه به بایگانی بالا رسید.
+mission.41.delivery	سرایدار نقشهٔ مسیر بازگشایی‌شده را تحویل گرفت.
+mission.42.delivery	قطار خدماتی به انبار باتری رسید و هر سه سکو روشن شدند.
+mission.43.delivery	اولین بستهٔ رمزدار مهر آبی خورد.
+mission.44.delivery	رن پس از قطار امدادی به فار هارت رسید.
+mission.45.delivery	تجهیزات بازرسی اسلیت به گردشگاه بالا رسید.
+mission.46.delivery	گروه تعمیرات دوم از مسیر داخلی به درمانگاه رسید.
+mission.47.delivery	قطار نیمه‌شب آخرین ایستگاه یادبود را روشن کرد.
+mission.48.delivery	اولین قطار جشن به ایستگاه مرکزی ویسل‌وود رسید.
+ui.route_ready	مسیر ایستگاه بعد تنظیم است
+ui.route_reserved	بخش خط اشغال است
+ui.route_wrong_stop	مقصد نادرست
+ui.route_held	علامت روی ایست است
+ui.forecast_closes	{hazard} تا {time} دیگر بسته می‌شود
+ui.forecast_reopens	{hazard} تا {time} دیگر باز می‌شود
+ui.route_block_note	{message} · {block}
+ui.ticket_at_stop	در ایستگاه
+ui.ticket_held	پشت علامت
+ui.ticket_queued	در صف
+ui.ticket_blocked	مسیر بسته
+ui.result_holding	زمان انتظار {time} · توقف اضطراری {brakes}
+ui.tutorial_post_office	بلیت ۰۱ را بررسی کنید. اگر سوزن به سوی ادارهٔ پست است، اعزام را آغاز کنید.
+ui.tutorial_bakery_ticket	بلیت ۰۱ و مهلت آن را بررسی کنید. مطمئن شوید سوزن به مسیر سربالایی نانوایی اشاره می‌کند.
+ui.tutorial_duck_signal	تا عبور اردک‌ها، علامت خط افقی را روی ایست نگه دارید. وقتی گذرگاه باز شد، اجازهٔ حرکت بدهید.
+ui.tutorial_next_bellflower	نامه‌ها رسیدند. پیش از رسیدن سرویس ۰۲، سوزن را به سوی بلفلاور تنظیم کنید.
+ui.20_rail_coins_earned	۲۰ سکهٔ راه‌آهن گرفتید
+ui.a_flat_bar_holds_the_train_a_chevron	خط افقی یعنی ایست. علامت پیکان یعنی اگر بخش خط آزاد است، قطار می‌تواند حرکت کند.
+ui.a_temporary_closure_blocks_this_route	این مسیر موقتاً بسته است.
+ui.achievements	دستاوردها
+ui.ad_unavailable	تبلیغ در دسترس نیست
+ui.add_to_favorites	افزودن به علاقه‌مندی‌ها
+ui.added_to_your_garage	به انبار قطارها اضافه شد.
+ui.an_original_railway_story_set_in_whistlewood_valley	داستانی تازه از راه‌آهن مینیاتوری درهٔ ویسل‌وود. ساخته‌شده با گودو و بلندر.
+ui.congestion_warning	تراکم ایستگاه در حال افزایش است؛ قطارهای کندتر را پشت چراغ نگه دارید تا تقاطع‌ها آزاد شوند.
+ui.another_train_occupies_the_route	قطار دیگری در این مسیر است.
+ui.back	بازگشت
+ui.begin_dispatch	آغاز شیفت
+ui.dispatch_compact	اعزام
+ui.brake_compact	ترمز
+ui.begin_story	آغاز داستان
+ui.brief	راهنما
+ui.buy_for_s	خرید · %s
+ui.chapter_d	فصل %s
+ui.clear_the_first_two_story_shifts_to_unlock	دو شیفت اول داستان را تمام کنید تا حالت بی‌پایان باز شود.
+ui.compare_the_route_preview_with_the_first_station	مسیر پیش‌بینی‌شده را با نخستین ایستگاه روی بلیت مقایسه کنید.
+ui.confirm	تأیید
+ui.continue	ادامه
+ui.cosmetic_shop	فروشگاه تزئینات
+ui.shop_compact	فروشگاه
+ui.credits	سازندگان
+ui.d_of_3_stars	%s از %s ستاره
+ui.departure_board	تابلوی حرکت
+ui.departures_compact	حرکت‌ها
+ui.due_ds	مهلت %s ثانیه
+ui.effects	جلوه‌های صوتی
+ui.emergency	ترمز اضطراری
+ui.emergency_brake_applied	ترمز اضطراری فعال شد.
+ui.emergency_ds	ترمز %s ثانیه
+ui.end_shift	پایان شیفت
+ui.endless_mode	حالت بی‌پایان
+ui.endless_shift	شیفت بی‌پایان
+ui.english_character_voices_were_designed_and_synthesized_with	صداهای انگلیسی با Qwen3-TTS ساخته شده‌اند. جلوه‌های صوتی راه‌آهن و رابط کاربری از آثار دارای مجوزِ فهرست‌شده در زیر استفاده می‌کنند.
+ui.equip	استفاده
+ui.equipped	در حال استفاده
+ui.favorite	علاقه‌مندی
+ui.follow_service_s_to_s_adjust_any_gold	قطار %s را به %s برسانید. سوزن‌های طلایی مسیر را تنظیم کنید.
+ui.high_contrast	کنتراست بالا
+ui.hint	راهنمای مسیر
+ui.journal	دفتر داستان
+ui.keyboard_shortcuts	میان‌برهای صفحه‌کلید
+ui.key_play	آغاز، مکث یا ادامه
+ui.key_emergency	ترمز اضطراری
+ui.key_hint	نمایش راهنما
+ui.key_slow	نصف سرعت
+ui.key_normal	سرعت عادی
+ui.key_fast	دو برابر سرعت
+ui.key_point	سوزن {n}
+ui.key_signal	علامت {n}
+ui.key_space	فاصله
+ui.key_show_labels	نمایش کلیدها روی نقشه
+ui.key_restore	بازگرداندن کلیدهای پیش‌فرض
+ui.key_instructions	برای تغییر کلید، یک فرمان را انتخاب کنید. اگر کلید انتخابی از قبل استفاده شده باشد، کلیدهای دو فرمان جابه‌جا می‌شوند. کلید Esc همیشه حرکت قطارها را متوقف می‌کند.
+ui.key_binding	{action} · {key}
+ui.key_capture	کلید فرمان «{action}» را فشار دهید. برای لغو، Esc را بزنید.
+ui.key_invalid	یک حرف، یکی از عددهای ردیف بالا یا کلید فاصله را به‌تنهایی فشار دهید. برای لغو، Esc را بزنید.
+ui.key_save_failed	ذخیرهٔ کلیدها انجام نشد. دوباره تلاش کنید.
+ui.language	زبان متن
+ui.locked	قفل
+ui.main_menu	منوی اصلی
+ui.master_volume	صدای کلی
+ui.mastery_avoid_emergency_and_keep_total_holds_under	مهارت · بدون ترمز اضطراری، مجموع انتظار را زیر {duration} نگه دارید.
+ui.mastery_challenge_available_on_replay	چالش مهارت در تکرار شیفت در دسترس است
+ui.mastery_challenge_complete	چالش مهارت کامل شد
+ui.mastery_finish_within_d_seconds	مهارت · کمتر از {duration} وقت بگذارید.
+ui.mastery_keep_total_signal_and_track_holds_under	مهارت · مجموع انتظار پشت علامت‌ها و در مسیر کمتر از {duration} باشد.
+ui.mastery_repair_d_blocks_without_using_emergency	مهارت · {blocks} را بدون ترمز اضطراری تعمیر کنید.
+ui.mastery_stop_the_freight_with_one_well_timed	مهارت · قطار باری را با یک ترمز اضطراری به‌موقع متوقف کنید.
+ui.mission_brief	دستور شیفت
+ui.music	موسیقی
+ui.next	بعدی
+ui.next_mission	شیفت بعد
+ui.opening_services	حرکت‌های نخست
+ui.optional_ad_20_rail_coins	تبلیغ اختیاری · ۲۰ سکه
+ui.owned	خریداری‌شده
+ui.pause	مکث
+ui.paused	در حالت مکث
+ui.achievement_count	{unlocked} نشان از {total} نشان
+ui.settings_reading	زبان و دسترس‌پذیری
+ui.settings_audio	تنظیمات صدا
+ui.journal_chapter_scenes_unlock	با پایان هر فصل، صحنهٔ آن به دفتر وقایع اضافه می‌شود.
+ui.journal_first_entry	نخستین نوبت را کامل کنید تا دفتر وقایع آغاز شود.
+ui.journal_entries	گزارش‌های اعزام
+ui.credits_sources	موسیقی، صدا و دارایی‌ها
+ui.play_voice	پخش صدا
+ui.progress_and_settings_are_saved_on_this_device	پیشرفت و تنظیمات روی همین دستگاه ذخیره می‌شوند. نسخهٔ مستقل بازی داده‌های بازیکن را ارسال نمی‌کند.
+ui.reduced_motion	حرکت کمتر
+ui.relaxed_timing	مهلت آسان‌تر
+ui.remove_favorite	حذف از علاقه‌مندی‌ها
+ui.repair	تعمیر
+ui.reset_all_progress_and_settings_on_this_device	پیشرفت و تنظیمات روی این دستگاه پاک شوند؟
+ui.reset_local_progress	پاک کردن پیشرفت
+ui.reset_view	نمای کامل راه‌آهن
+ui.zoom_in	بزرگ‌نمایی
+ui.zoom_out	کوچک‌نمایی
+ui.rotate_left	چرخش به چپ
+ui.rotate_right	چرخش به راست
+ui.restart	شروع دوباره
+ui.retry	تلاش دوباره
+ui.review_the_departure_board_and_try_again	تابلوی حرکت را بررسی کنید و دوباره تلاش کنید.
+ui.reward_for_completing_chapter_d	پاداش پایان فصل %s.
+ui.route_aligned_with_the_next_station	مسیر به ایستگاه بعدی می‌رسد.
+ui.running	در حرکت
+ui.s_rail_district	ناحیهٔ راه‌آهن %s
+ui.s_s	%s  %s
+ui.save_storage_needs_attention_recovered_progress_is_shown	ذخیره‌سازی نیاز به بررسی دارد. پیشرفت بازیابی‌شده در صورت دسترسی نمایش داده می‌شود.
+ui.service_s_arrived_at_s	قطار %s به %s رسید.
+ui.service_s_s	قطار %s. %s
+ui.set_the_points_during_planning_then_begin_the	پیش از آغاز شیفت، سوزن‌ها را تنظیم کنید.
+ui.settings	تنظیمات
+ui.shift_complete	شیفت کامل شد
+ui.shift_ended	شیفت پایان یافت
+ui.shift_paused_you_can_set_points_and_signals	شیفت در مکث است. هنوز می‌توانید سوزن‌ها و علامت‌ها را تنظیم کنید.
+ui.shift_report	گزارش شیفت
+ui.signal_released	علامت عبور باز شد.
+ui.signal_set_to_hold	علامت روی ایست قرار گرفت.
+ui.skip	رد کردن
+ui.skip_voice	رد کردن صدا
+ui.soundtrack	موسیقی متن
+ui.soundtrack_attribution	آبسترکشن · تالبیرد استودیوز\nCreative Commons CC0 1.0 · creativecommons.org/publicdomain/zero/1.0/
+ui.speaking	در حال صحبت
+ui.story_campaign	داستان
+ui.subtitle	آخرین سوت
+ui.subtitles	زیرنویس
+ui.tap_an_engine_or_a_departure_to_inspect	برای دیدن مسیر، روی قطار یا کارت حرکت بزنید.
+ui.text_size	اندازهٔ متن
+ui.the_active_points_lead_to_a_different_station	سوزن‌ها به ایستگاه دیگری راه می‌دهند.
+ui.the_route_has_a_signal_set_to_hold	علامتی در مسیر روی ایست است.
+ui.these_points_are_locked_until_the_train_has	تا عبور قطار، این سوزن قفل می‌ماند.
+ui.turntable_aligning	تا وقتی پل گردان هم‌راستا شود، قطارها کنار لبه می‌ایستند.
+ui.turntable_occupied	پس از عبور واگن، پل گردان از حالت قفل خارج می‌شود.
+ui.turntable_wait	هم‌راستایی
+mission.27.title	پل گردان بزرگ
+mission.27.brief	پیش از رسیدن قطار به لبه، روی پل گردان بزنید تا مسیر خروج را انتخاب کنید. پس از عبور واگن، دوباره پل را بچرخانید.
+mission.27.station.U	آشیانهٔ گردِ شمالی
+mission.27.station.M	شهرداری
+mission.27.station.L	انبار بار
+mission.28.title	هیاهوی بازار شبانه
+mission.28.brief	به اعلان‌های بسته‌شدن سکوی بازار فانوس‌ها و گذر ادویه توجه کنید. وقتی سکوها باز شدند، قطارهای مسافری را وارد کنید.
+mission.28.station.U	بازار فانوس‌ها
+mission.28.station.M	گذر ادویه
+mission.28.station.L	دروازهٔ جنوبی
+ui.title	قطار سریع سوزن‌گاه
+ui.title_logo	قطار سریع\nسوزن‌گاه
+ui.title_tagline	آخرین سوت
+ui.track_restored_all_services_can_now_use_this	خط تعمیر شد. همهٔ قطارها می‌توانند از این بخش عبور کنند.
+ui.train_garage	انبار قطارها
+ui.unequip	برداشتن
+ui.unlock_by_clearing_story_shift_d	برای باز شدن، شیفت %s داستان را تمام کنید.
+ui.unlocked	باز شد
+ui.unlocked_s	باز شد: %s
+ui.valley_masthead	راه‌آهن درهٔ ویسل‌وود
+ui.sound_effects	جلوه‌های صوتی
+ui.voice	صدای شخصیت‌ها
+ui.your_collection_starts_when_you_earn_a_chapter	برای شروع مجموعه، یک فصل را تمام کنید یا تزئینی بخرید.
+ui.resume	ادامه
+ui.voice_language	زبان صدا
+ui.ok	باشه
+ui.cancel	لغو
+ui.rotate_device	برای هدایت قطارها دستگاه را افقی بگیرید.
+ui.percent	%s٪
+ui.short_seconds	%s ثانیه
+ui.shift_progress	{done} از {total} تحویل شد
+ui.endless_progress	{done} تحویل شد · {points}
+ui.endless_record	رکورد: {points} · {deliveries} · {time} · {streak} تحویل ایمن پیاپی
+ui.result_summary	{deliveries} · {on_time} به‌موقع · {points} · پاداش {reward}
+ui.metric_deliveries	تحویل‌ها
+ui.metric_on_time	به‌موقع
+ui.metric_score	امتیاز
+ui.metric_coins	سکه‌های دریافتی
+ui.confirm_purchase	{item} را به بهای {price} می‌خرید؟
+ui.endless_brief	تحویل‌های ایمن را پشت سر هم انجام دهید. با رساندن قطارهای سریع‌السیر در زمان تعیین‌شده امتیاز بیشتری بگیرید. توقف اضطراری این زنجیره را قطع می‌کند.
+ui.reopening_festival	جشن بازگشایی هارت‌لاین
+ui.festival_conditions	در هارت‌لاین از قطارهای ویژهٔ جشن و سرویس‌های شبانه استقبال کنید. این جشن رکورد جداگانه‌ای دارد.
+ui.endless_details	رکورد تحویل ایمن {streak} · پاداش زمان‌بندی {fast} · مسیرهای بهینه {efficient}
+ui.recovery_interval	وقفهٔ ترافیک
+ui.traffic_level	سطح ترافیک %s
+ui.bonus_ds	پاداش %s ثانیه
+ui.ticket_stops	سرویس {service} · {stops}
+ui.manifest_cargo	بار · {cargo}
+ui.station_mismatch	محل ورود {actual} · توقف درست {expected}
+ui.postbag_photo	عکسِ داخل کیسهٔ پست
+cargo.sealed_postbag	کیسهٔ پستِ مهرشده
+cargo.fragile_peaches	جعبه‌های هلو، آسیب‌پذیر
+ui.mastery_protect_peaches	مهارت · جعبه‌های هلو را با کمتر از {duration} تأخیر و بدون ترمز اضطراری در مسیر تحویل دهید.
+ui.peaches_safe	جعبه‌های هلو سالم به بارانداز باغ رسیدند.
+ui.peaches_bruised	جعبه‌ها رسیدند. برای پاداش باغ، بار را به‌موقع و بدون تکان شدید تحویل دهید.
+ui.occupied_blocks	بخش‌های اشغال‌شده · {count}
+ui.manual_signal_for	علامت دستی · {time}
+ui.interlock_restored	محافظ علامت دوباره فعال شد
+ui.ivy_clock_clue	ساعت سکوی پیچک هنوز کار می‌کند. حروف اول نام الیو زیر صفحهٔ آن حک شده‌اند.
+ui.track_grade	شیب تند · {pace}٪ سرعت
+ui.tunnel_section	تونل‌های دوقلو
+ui.viaduct_section	پل دره
+ui.single_section_clear	ورود آزاد است
+ui.single_section_busy	در اختیار قطار {service}
+ui.points_ice_countdown	یخ‌زدگی سوزن · {time}
+ui.snowdrift	برف انباشته
+ui.snowdrift_cleared	برف‌روب مسیر بالایی را باز کرد. قطارهای مسافری می‌توانند عبور کنند.
+ui.snow_in	برف تا {time} دیگر
+ui.avalanche_warning_notice	هشدار بهمن. بخش‌های علامت‌گذاری‌شده را بررسی کنید و مسیر جایگزین بچینید.
+ui.tower_panels_lit	تابلوهای روشن فرستنده · {lit}/{total}
+ui.mastery_mountain_mail	مهارت · قطار پست ۰۱ را از گردنه تا {first} و قطار پست ۰۵ را از مسیر کمری تا {second} به مقصد برسانید.
+ui.mountain_mail_result	هدف‌های مسیر پست انجام‌شده · {done}/{total}
+ui.throat_occupied	مسیرهای ورودی اشغال‌شدهٔ مرکز · {count}
+ui.express_priority	تندروی اولویت‌دار {service} · مهلت {time}
+ui.mastery_clock_left	زمان باقی‌مانده برای مهارت · {time}
+ui.mastery_clock_expired	مهلت کسب مهارت تمام شد
+ui.mastery_clock_and_holds	مهارت · در {limit} دقیقه کار را تمام کنید و مجموع توقف‌ها را زیر {duration} نگه دارید.
+ui.power_in	قطع برق تا {time} دیگر
+ui.clock_met	شیفت در مهلت هفت‌دقیقه‌ای تمام شد.
+ui.clock_missed	شیفت شهر پس از مهلت هفت‌دقیقه‌ای تمام شد.
+ui.inspection_manual	علامت غرب · محافظت دستی مسیر
+ui.window_open	باز
+ui.window_closed	بسته
+ui.slate_windows	سکو {platform} · مسیر گروه تعمیر {crew}
+ui.slate_safety_report	گزارش ایمنی اسلیت · {arrivals} ورود ایمن · {brakes} توقف اضطراری
+ui.archive_unlisted	سکوی ثبت‌نشده
+ui.archive_route_pending	بلیت بایگانی · ایستگاه دوم ثبت نشده
+ui.archive_route_open	بلیت بایگانی · ایستگاه گمشده تأیید شد
+ui.archive_stamp	بایگانی ساعت بلیت را مهر کرد. همین قطار به سکوی پنهان ادامه می‌دهد.
+cargo.clinic_medicine	داروی فوری برای میپل‌بروک
+cargo.storm_survey	جعبهٔ ضدآب نقشهٔ خط هارت‌لاین
+ui.rain_flooded	بخش‌های آب‌گرفته · {count}
+ui.flood_in	آب‌گرفتگی تا {time} دیگر
+ui.clinic_priority	قطار دارو {service} · مهلت {time}
+ui.medicine_arrived	دارو به درمانگاه میپل‌بروک رسید.
+ui.workshop_needs_water	آتش‌نشانی · آب را از شیر آتش‌نشانی بگیرید
+ui.workshop_water_filled	آب بارگیری شد · به کارگاه ادامه دهید
+ui.workshop_safe	کارگاه ایمن شد. گروه آتش‌نشانی و شاگردان دوباره کنار هم هستند.
+ui.lanterns_backup	قطع برق · فانوس‌های پشتیبان مسیر را بخوانید
+ui.lanterns_manual	دروازهٔ غرب · محافظت دستی
+ui.runaway_marked_siding	قطار باری را از خط نشانه در مسیر مهار عبور دهید
+ui.brake_now	الان ترمز کنید
+ui.runaway_braking	ترمز فعال شد · مسیر مهار چرخ‌ها را گرفت
+ui.runaway_secured	قطار باری و راننده‌اش در مسیر مهار در امان هستند.
+ui.storm_repairs	تعمیرهای توفان انجام‌شده · {done}/{total}
+ui.school_home	قطارهای مدرسه که به خانه رسیدند · {done}/{total}
+ui.school_reunion	قطارهای مدرسه بچه‌ها را سالم به خانواده‌هایشان رساندند.
+ui.storm_bridge_closes	پل تا {time} دیگر بسته می‌شود
+ui.storm_bridge_closed	پل بسته است · بازگشایی تا {time} دیگر
+ui.storm_bridge_clear	پل دوباره باز است
+ui.survey_arrived	جعبهٔ نقشه سالم به بایگانی مرتفع رسید.
+cargo.caretaker_survey	نقشهٔ بازیافتهٔ الیو برای نگهبان
+cargo.far_hearth_aid	نخستین محمولهٔ امدادی برای فار هارت
+cargo.aunt_wren_passenger	خاله رِن سوار قطار است
+cargo.slate_inspection_case	تجهیزات بازرسی اسلیت
+ui.heartline_survey_arrived	نقشهٔ الیو به نگهبان رسید.
+ui.heartline_survey_progress	مسیر نقشه بازسازی شد · {done}/{total}
+ui.heartline_lights	ایستگاه‌های روشن · {done}/{total}
+ui.heartline_post_clue	نشانه‌های بلیت را با نام ایستگاه‌ها تطبیق دهید.
+ui.heartline_ticket_code	مهر مومی، بعد جوهر آبی
+ui.heartline_post_next	مهر مومی بسته را مهر کرد. نشانهٔ آبی به ایستگاه مهر آبی اشاره دارد.
+ui.heartline_post_complete	مسیر رمزگذاری‌شده تأیید شد.
+ui.heartline_waiting	فار هارت منتظر نخستین محمولهٔ امدادی است.
+ui.heartline_aid_arrived	امداد رسید · خاله رِن در راه است
+ui.heartline_reunited	الیو و خاله رِن دوباره کنار هم هستند.
+ui.heartline_inspection_pending	قطار بازرسی اسلیت در جدول حرکت است.
+ui.heartline_inspection_arrived	تجهیزات بازرسی رسید.
+ui.heartline_approved	مدیر اسلیت اجازهٔ بازگشایی خط هارت‌لاین را صادر کرد.
+ui.heartline_drainage	مسیر زهکشی {drain} · مسدودی‌های فعال {count}
+ui.heartline_midnight_start	سه توقف برای نخستین قطار نیمه‌شب
+ui.heartline_midnight_progress	قطار نیمه‌شب در {station} · {done}/{total}
+ui.heartline_festival_arrived	آخرین قطار به ایستگاه مرکزی ویسل‌وود رسید.
+ui.speed_half	نیم‌سرعت
+ui.speed_normal	۱×
+ui.speed_double	۲×
+ui.compass_north	شمال
+ui.finale_location	ایستگاه مرکزی ویسل‌وود
+ui.skip_scene	رد کردن صحنه
+ui.replay_finale	بازپخش پایان داستان
+ui.chapter_scenes	صحنه‌های فصل‌ها
+ui.replay_chapter_scene	بازپخش صحنهٔ فصل
+chapter.1.clue_title	عکس دوراهی شمارهٔ نه
+chapter.1.clue_note	چراغ متروک دو بار چشمک زد و رد ماجرا به فاگ‌بروک رسید.
+chapter.2.clue_title	نامهٔ الیو
+chapter.2.clue_note	الیو به‌جای تمبر، طرح برج علامت‌دهی فراست‌پیک را کشیده است.
+chapter.3.clue_title	پیام فراست‌پیک
+chapter.3.clue_note	هارت‌لاین هنوز زنده است.
+chapter.4.clue_title	دفتر دوم
+chapter.4.clue_note	پس از سیل، کارمند بایگانی مسیر حذف‌شده از جدول رسمی را در دفترش ثبت کرد.
+chapter.5.clue_title	نقشهٔ بازیافته
+chapter.5.clue_note	در نقشهٔ الیو، ایستگاه دوردست هارت‌لاین باز است.
+dialogue.08_3	سال‌هاست کسی از آن خط عبور نکرده. پس همین حالا چه کسی سوت زد؟
+dialogue.08_4	فردا واگن قدیمی پست را تا فاگ‌بروک دنبال می‌کنم. کسی در طول این خط می‌خواست صدایش را بشنویم.
+dialogue.08_5	عکس را جایی بگذار که نور صبح به آن برسد. می‌خواهم ببینیم راه‌آهنی که پشت سر می‌گذاریم مال چه کسی بود.
+dialogue.16_3	شش ماه پیش، وقتی دنبال هارت‌لاین می‌گشت، ناپدید شد. به او گفتم این کار می‌تواند تا صبح صبر کند.
+dialogue.16_4	رسید را با همان حروف اول اسمش امضا کرده. جای تمبر، برج فراست‌پیک را کشیده است.
+dialogue.16_5	صدای سوت از ارتفاعات آمد. اگر دنبالش رفتیم، دستکش، چای داغ و روغن چراغ کافی برای برگشت بردار.
+dialogue.24_3	هارت‌لاین هنوز زنده است. تمام پیام همین بود، حتی دو ضربهٔ آخرش.
+dialogue.24_4	الیو به‌جای امضا دو ضربه می‌زد. به دفترهای قدیمی شهر احتیاج داریم.
+dialogue.24_5	اینجا کسی یک خط آهن کامل را در دفتر زنگ‌ها حفظ کرده. ببینیم شهر در نقشه‌هایش چه چیزی نگه داشته است.
+dialogue.32_3	این دست‌خط را می‌شناسم. همان کارمندی است که بعد از سیل یک دفتر دوم داشت.
+dialogue.32_4	پیدایش کردم. خط را بستند چون ارتباط دره با ایستگاه دوردست قطع شد. ریل‌ها تا همان‌جا می‌رسیدند.
+dialogue.32_5	ریل‌ها ما را تا اینجا آورده‌اند. وقتی باران شروع شود، به هر علامتی که لازم باشد جواب می‌دهم.
+dialogue.40_3	محفظهٔ نقشه خشک است. حتی چفت فنری هم باز نشده. باید از کارمندی که بسته‌بندی‌اش کرد تشکر کنم.
+dialogue.40_4	این نقشهٔ کامل هارت‌لاین است که الیو کشیده. ایستگاه دوردست را باز علامت زده. پیدایش می‌کنیم.
+dialogue.40_5	باران نصف اسم را از روی تابلوی قدیمی پاک کرده. اما حرف اول هنوز پیداست. فردا بقیه را پیدا می‌کنیم.
+count.points	{n} امتیاز
+count.points.plural	{n} امتیاز
+count.deliveries	{n} تحویل
+count.deliveries.plural	{n} تحویل
+count.coins	{n} سکهٔ راه‌آهن
+count.coins.plural	{n} سکهٔ راه‌آهن
+count.blocks	{n} بخش خط
+count.blocks.plural	{n} بخش خط
+count.seconds	{n} ثانیه
+count.seconds.plural	{n} ثانیه
+train.mail	پست
+train.passenger	مسافری
+train.bakery	نانوایی
+train.freight	باری
+train.express	سریع‌السیر
+train.maintenance	تعمیرات
+train.snowplow	برف‌روب
+train.rescue	امداد
+train.festival	جشنواره
+train.midnight	نیمه‌شب
+train.runaway	مهارنشده
+hazard.ducks	اردک‌ها
+hazard.bridge	پل
+hazard.fog	مه
+hazard.rain	باران
+hazard.snow	برف
+hazard.avalanche	بهمن
+hazard.parade	رژه
+hazard.platform	سکو
+hazard.maintenance	تعمیرات
+hazard.closure	مسدود
+hazard.night	شب
+hazard.flood	سیل
+hazard.power	قطع برق
+region.1.place	ویسل‌وود
+region.2.place	فاگ‌بروک
+region.3.place	فراست‌پیک
+region.4.place	براس‌بل
+region.5.place	استورم‌واچ
+region.6.place	هارت‌لاین
+region.1.title	خوش آمدید به ویسل‌وود
+region.2.title	راز فاگ‌بروک
+region.3.title	گذرگاه فراست‌پیک
+region.4.title	شهر ساعت‌ها
+region.5.title	باران بزرگ
+region.6.title	آخرین سوت
+speaker.w	خاله رِن
+speaker.p	پیپ
+speaker.n	نیکس
+speaker.b	برمبل
+speaker.s	بازرس اسلیت
+speaker.e	الیو
+cosmetic.category.locomotives	لوکوموتیوها
+cosmetic.category.wagons	واگن‌ها
+cosmetic.category.signals	علامت‌های عبور
+cosmetic.category.stations	تزئین ایستگاه
+cosmetic.category.whistles	جلوهٔ سوت
+cosmetic.category.hats	کلاه‌ها
+cosmetic.item.0_0	قطار توت‌فرنگی
+achievement.first.title	نخستین شیفت
+achievement.first.description	نخستین شیفت داستان را کامل کنید.
+failure.wrong_station.title	سکوی اشتباه
+failure.wrong_station.hint	پیش از باز کردن علامت، ایستگاه بعدی روی بلیت را با مسیر روشن‌شده مقایسه کنید.
+failure.deadline.title	مهلت تحویل گذشت
+failure.deadline.hint	مسیر قطار سریع‌السیر یا امداد را پیش از حرکت آماده کنید. قطار کند را بیرون از بخش مشترک نگه دارید.
+failure.duck_collision.title	قطار به اردک‌ها برخورد کرد
+failure.duck_collision.hint	تا خروج اردک‌ها از ریل، علامت را روی ایست نگه دارید یا قطار را به کنارگذر هدایت کنید.
+ui.duck_route_warning	اردک‌ها روی ریل هستند. علامت را روی ایست نگه دارید.
+failure.collision.title	تداخل قطارها در تقاطع بدون محافظ
+failure.collision.hint	خرابی، محافظ تقاطع را از کار انداخته است. تا آزاد شدن خط، علامت را روی ایست نگه دارید.
+failure.congestion.title	قفل شدن محوطه بر اثر تراکم
+failure.congestion.hint	قطارهای کندتر را پشت چراغ نگه دارید تا تقاطع‌های مشترک بسته نشوند و سکوها خالی بمانند.
+failure.runaway.title	قطار باری از خط فرار گذشت
+failure.runaway.hint	قطار را به خط فرار هدایت کنید. در میانهٔ خط ترمز بگیرید.
+failure.dead_end.title	قطار به انتهای خط رسید
+failure.dead_end.hint	پیش از حرکت دادن قطار، مسیر را بررسی کنید.
+mission.01.title	نخستین سوت
+mission.01.brief	مطمئن شوید سوزن به سوی ادارهٔ پست است. وقتی قطار پست از تقاطع گذشت، سوزن را برای قطار مسافری به سوی بل‌فلاور بچرخانید.
+mission.01.station.U	ادارهٔ پست
+mission.01.station.L	بل‌فلاور
+mission.02.title	قطار سریع صبحانه
+endless.1.title	حلقهٔ ویسل‌وود
+endless.2.title	گرگ‌ومیش فاگ‌بروک
+endless.3.title	گذرگاه فراست‌پیک
+endless.4.title	ساعت شلوغی براس‌بل
+endless.5.title	هارت‌لاین پس از تاریکی
+dialogue.01_1	یه سوزن کوچولو، یه قطار کوچولو. دیگه چی ممکنه خراب بشه؟
+dialogue.01_2	اول سوزن رو به طرف پست بچرخون. من سوت رو امتحان می‌کنم. همین توی اتاق.
+dialogue.01_3	نامه‌ها رسیدن، مسافرا هم رسیدن. مرغ‌های سه تا آبادی اون‌طرف‌تر هم بیدار شدن.
+dialogue.01_4	امروز دو تا چیز یاد گرفتم. پیکان طلایی مسیر رو نشون می‌ده و سوت کوچولو گاهی خیلی بلند صدا می‌ده.
+dialogue.01_5	پیش از باز شدن نانوایی و راه افتادن گاری‌های شیر، دره با سوت ما بیدار می‌شه. صبح بخیر، مسئول خط.
+dialogue.01_6	سوزن رو لمس کن یا کلید D رو بزن تا جهتش عوض بشه. پیکان نشون می‌ده قطار بعدی از کدوم راه می‌ره.
+dialogue.01_7	برای تنظیم سوزن عجله نکن. زمان‌بندی فقط وقتی شروع می‌شه که شیفت رو آغاز کنی.
+mission.02.brief	توت‌فرنگی‌ها را پیش از رسیدن قطار مسافری صبح از مسیر سربالایی به نانوایی برسانید.
+mission.02.station.U	نانوایی
+mission.02.station.M	چمنزار روستا
+mission.02.phase.1	بارگیری‌های صبح
+dialogue.02_1	اگه توت‌فرنگی‌ها دیر برسن، صبحانه رسماً لغوه!
+dialogue.02_2	بار نانوایی مهلت تحویل داره. بلیتش رو ببین و قبل از رسیدنش سوزن سربالایی رو تنظیم کن.
+dialogue.02_3	نانوا یه پای با واگن خالی پس فرستاده. می‌گه اون برشِ گمشده برای کنترل کیفیت بوده.
+dialogue.02_4	پس خودم هم کیفیتش رو امتحان می‌کنم. صبحانه حقته.
+dialogue.02_5	بلیت هر قطار ایستگاه‌هاش رو به ترتیب نشون می‌ده. بلیت رو لمس کن تا مسیرش روی نقشه مشخص بشه.
+mission.03.title	رژهٔ بزرگ اردک‌ها
+mission.03.brief	در هر نوبت عبور اردک‌ها، علامت مسیر مستقیم را روی ایست نگه دارید. اگر قطار در حالی عبور کند که اردک‌ها روی ریل هستند، برخورد رخ می‌دهد. می‌توانید در سوزن اول به مسیر کنارگذر بروید. علامت کنارگذر برای توقف یک قطار جا دارد. دو سوزن بعدی را برای برکهٔ اردک‌ها، نانوایی یا جادهٔ آسیاب تنظیم کنید.
+mission.03.station.U	برکهٔ اردک‌ها
+mission.03.station.M	نانوایی
+mission.03.station.L	جادهٔ آسیاب
+mission.03.phase.1	عبور از گذرگاه مدرسه
+dialogue.03_1	هیچ‌کس نترسه! ظاهراً اردک‌ها اتحادیه تشکیل دادن.
+dialogue.03_2	شمارش معکوس گذرگاه رو می‌بینی؟ قطار رو پشت علامت خطِ صاف نگه دار تا آخرین جوجه هم رد بشه.
+dialogue.03_3	یکی‌شون به قطار تعظیم کرد. یا تشکر بود یا شکایت رسمی.
+dialogue.03_4	اسم اون‌که روبان آبی داره ادناست. به نظرم هر دو بود.
+dialogue.03_5	وقتی اردک‌ها از ریل کنار رفتن، علامت رو لمس کن تا قطار راه بیفته. شمارش معکوس می‌گه کی باید حواست باشه.
+mission.04.title	علامت خواب‌آلود
+mission.04.brief	با عبور قطار از نقطهٔ مشخص، بازوی علامت به حالت ایست برمی‌گردد. برای هر سرویس دوباره راه را باز کنید.
+mission.04.station.M	مرکزی
+mission.04.station.U	سکوی شمالی
+mission.04.phase.1	گشت رئیس ایستگاه
+dialogue.04_1	قرمز یعنی ایست. سبز یعنی حرکت. ظاهراً خروپف یعنی هیچ‌کدوم.
+dialogue.04_2	این علامت خودش به حالت ایست برمی‌گرده. برای هر قطار بازش کن و ببین سوزن به کدوم طرفه.
+dialogue.04_3	رئیس ایستگاه تازه بیدار شد و ورود قطاری رو اعلام کرد که ده دقیقه پیش رفته بود خونه.
+dialogue.04_4	من یه بار هفت قطار رو با شالی فرستادم که خیال می‌کردم کلاه خوابمه. نظری ندارم.
+dialogue.04_5	هر وقت لازم شد بازی رو مکث کن. وقتی قطارها ایستادن هم می‌تونی سوزن رو بچرخونی.
+mission.05.title	سکوهای قاطی‌شده
+mission.05.brief	سه سکو در یک محوطه قرار دارند. پیش از تنظیم سوزن‌ها بلیت هر قطار را بخوانید.
+mission.05.station.U	سکوی پست
+mission.05.station.M	سکوی مسافری
+mission.05.station.L	سکوی بار
+mission.05.phase.1	بسته‌های صبح
+mission.05.phase.2	رسیدهای برگشتی
+dialogue.05_1	سکوی سه نانوایی نیست. قبلاً هم در این باره حرف زدیم.
+dialogue.05_2	شمارهٔ سرویس‌ها روی لوکوموتیوهاست. یکی رو روی صفحه لمس کن تا ببینی سوزن‌ها به کجا می‌فرستنش.
+dialogue.05_3	سه سکو و سه نوع بار. همه‌چیز دقیقاً سر جای خودشه.
+dialogue.05_4	به‌جز ناهار من. گربهٔ ایستگاه فرستادتش جایی که از نظر قانونی نمی‌تونم اسم ببرم.
+mission.06.title	بادکنک‌ها بر فراز بل‌فلاور
+mission.06.brief	هنگام هوا کردن بادکنک‌ها سکوی جشنواره بسته می‌شود. ورود قطارهای دیگر را با این وقفه هماهنگ کنید.
+mission.06.station.U	جشنواره
+mission.06.station.M	میدان شهر
+mission.06.station.L	بازار
+mission.06.phase.1	ورود گروه موسیقی
+mission.06.phase.2	تمرین فانوس‌ها
+dialogue.06_1	جشن ظهر شروع می‌شه و ظاهراً همهٔ دره دعوتن.
+dialogue.06_2	گروه بادکنک‌ها بین پروازها سکو رو قرض می‌گیره. صبر کن خالی بشه و در این فاصله به بقیهٔ ایستگاه‌ها برس.
+dialogue.06_3	ببین! روی هر بادکنک اسم ایستگاه یکی رو نوشته‌ن.
+dialogue.06_4	وقتی هم‌سن تو بودم اسم ایستگاهم رو روی بادبادک نوشتم. الیو تا فاگ‌بروک دنبالش دوید.
+mission.07.title	کیسهٔ پست گمشده
+mission.07.brief	فهرست سرویس‌ها را بررسی کنید. لوکوموتیو مسافری کیسهٔ پستِ مرکز قدیمی تفکیک را حمل می‌کند.
+mission.07.station.M	مرکز قدیمی تفکیک پست
+mission.07.station.U	مرکزی
+mission.07.station.L	ریخته‌گری
+mission.07.phase.1	برگهٔ تحویل دوباره
+mission.07.phase.2	مرتب‌کردن پیوست‌ها
+dialogue.07_1	عجیبه. روی نامه نشانی ایستگاهی رو نوشته‌ن که سال‌ها پیش بسته شده.
+dialogue.07_2	مرکز قدیمی هنوز مرسوله‌های ویژه رو می‌پذیره. مقصد رو بخون. کار همیشگی لوکوموتیو اینجا کمکی نمی‌کنه.
+dialogue.07_3	توی کیسهٔ پست یه عکسه. چهار نفر از کارکنان راه‌آهن، یه رئیس قطار خرگوش و علامتی که تا حالا ندیدم.
+dialogue.07_4	لطفاً اینجا نگهش دار. فکر کنم می‌دونم چه کسی درست بیرون قاب وایستاده بود.
+mission.08.title	شبح دوراهی شمارهٔ نه
+mission.08.brief	شیفت شب را در سه ایستگاه به پایان برسانید. بعد ببینید چراغ متروک دوباره چشمک می‌زند یا نه.
+mission.08.station.U	دوراهی شمارهٔ نه
+mission.08.station.M	ویسل‌وود
+mission.08.station.L	توقفگاه فانوس
+mission.08.phase.1	آخرین قطارهای ورودی
+mission.08.phase.2	شب‌زنده‌داری دوراهی نه
+dialogue.08_1	سه توقف معمولی داریم و بعد برای شب می‌بندیم. کاری به اون چراغ بی‌استفاده نداشته باش.
+dialogue.08_2	دوتا دوتا چشمک می‌زنه. فکر می‌کردم قبل از اینکه من به دنیا بیام از کار افتاده.
+mission.09.title	در دل مه
+mission.09.brief	خطوط طلایی بخش‌های اشغال‌شدهٔ ریل را نشان می‌دهند. برای هدایت ایمن قطارها در مه، از علامت‌ها، پیش‌نمایش مسیر و تابلوی حرکت استفاده کنید.
+mission.09.station.U	فاگ‌بروک
+mission.09.station.M	خانهٔ کنار دریاچه
+mission.09.station.L	جنگل فانوس
+mission.09.phase.1	کناررفتن مه از دریاچه
+mission.09.phase.2	چراغ‌های پس از گرگ‌ومیش
+dialogue.09_1	مه شاید درخت‌ها رو بپوشونه، ولی یه مسئول خط خوب قطار رو گم نمی‌کنه.
+dialogue.09_2	خط طلایی وسط هر بخش یعنی اون بخش اشغاله. اول قطار دریاچه رو بیار، بعد بریم دنبال اون علامت.
+dialogue.09_3	نگهبان دریاچه هم چراغ عجیب رو دیده. درست قبل از صبحانه توی پنجره‌اش برق زده.
+dialogue.09_4	علامتی به این دوری از دوراهی نه نباید روی مدار همون دفتر باشه. دفتر ثبت رو باز بذار.
+dialogue.09_5	فاگ‌بروک بوی چوب خیس و آخرین سیب‌های سال رو می‌ده. یه جای اون‌طرف دریاچه، تکهٔ بعدی قصه‌مونه.
+mission.10.title	مسیر انحرافی باغ
+mission.10.brief	خط کنار باغ بسته است. میوه‌ها را از پیچ پایینی به بارانداز برسانید.
+mission.10.station.U	بارانداز باغ
+mission.10.station.M	کنار دریاچه
+mission.10.station.L	اسکلهٔ پایین
+mission.10.phase.1	واگن‌های میوه از شمال
+mission.10.phase.2	بار شبانهٔ باغ
+dialogue.10_1	این هلوها بیشتر از من سفر کرده‌ن.
+dialogue.10_2	خط همیشگی زیر آبه. می‌شه محصول رو از پیچ پایین رد کنیم و به‌موقع به بارانداز برسیم؟
+dialogue.10_3	همه‌چیز سالم رسید. یعنی هلوها سالم رسیدن. ساق پام خورد به میز بسته‌بندی.
+dialogue.10_4	فاگ‌بروک جای آب‌گرفتگی رو روی این ستون‌ها ثبت می‌کنه. این یکی مال روزیه که هارت‌لاین بسته شد.
+mission.11.title	سریع‌السیر نقره‌ای
+mission.11.brief	قطار باری کند را نگه دارید تا سریع‌السیر از بخش مشترک بگذرد.
+mission.11.station.M	اسکلهٔ نقره‌ای
+mission.11.station.U	خانهٔ آسیاب
+mission.11.station.L	انبار بار
+mission.11.phase.1	عبور قطارهای مستقیم
+mission.11.phase.2	بازگشت قطار نقره‌ای
+dialogue.11_1	این سریع‌السیر منتظر هیچ‌کس نمی‌مونه، حتی جدول خودش.
+dialogue.11_2	لوکوموتیو سنگین باری رو نگه دار تا سریع‌السیر از بخش مشترک رد بشه. هر دو به توقفشون می‌رسن.
+dialogue.11_3	دیدم رانندهٔ باری وقتی سریع‌السیر رد شد کلاهش رو به نشونهٔ سلام بالا برد. زمان‌بندی خوبی بود.
+dialogue.11_4	رئیس قطار یه کارت قدیمی راه‌آهن برامون گذاشت. پشت مسیر چاپ‌شده، یکی یه قلب کوچولو کشیده.
+mission.12.title	پل بازشو
+mission.12.brief	در اولین فرصت عبور، قطار پست را بفرستید یا آن را پشت علامت غربی نگه دارید تا بار زودتر تخلیه شود. وقتی پل بالاست، سرویس ساحل را ادامه دهید.
+mission.12.station.U	بارانداز پل
+mission.12.station.M	ساحل
+mission.12.station.L	قایق‌خانه
+mission.12.phase.1	قایق‌ها کنار پل
+mission.12.phase.2	آخرین گشت ناخدا
+dialogue.12_1	پل داره باز می‌شه! برای قایق‌ها عالیه و برای قطارها چندان عالی نیست.
+dialogue.12_2	زمان پل دوره‌ایه. قبل از اینکه قطار کندی رو به بارانداز بفرستی نگاهش کن.
+dialogue.12_3	ناخدا به تک‌تک واگن‌ها سلام داد. قایقش از همهٔ قایق‌های دریاچه کوچک‌تر بود.
+dialogue.12_4	کوچکی ایرادی نداره. یا حرکتش توی برنامه جا می‌شه یا نمی‌شه. بخواه دفتر پاییز پارسالش رو نشون بده.
+mission.13.title	سکو زیر پیچک‌ها
+mission.13.brief	لوکوموتیو تعمیرات می‌تواند خط فرعی پوشیده را باز کند. نخستین سرویس پستی پس از سال‌ها را پشت سرش بفرستید.
+mission.13.station.U	سکوی پیچک
+mission.13.station.M	فاگ‌بروک
+mission.13.station.L	محوطهٔ چوب
+mission.13.phase.1	نخستین نامه‌ها از بارانداز
+mission.13.phase.2	مسیر سرایدار
+dialogue.13_1	یکی این سکو رو تمیز نگه داشته. ولی چرا؟
+dialogue.13_2	قطار تعمیرات می‌تونه از راه مسدود رد بشه و مسیر رو برای همهٔ قطارهای پشت سرش باز کنه.
+dialogue.13_3	ساعت سکو هنوز کار می‌کنه. روی محور کوکش روغن تازه هست.
+dialogue.13_4	یه قوطی بیسکویت هویجی هم پیدا کردم. طبیعیه که فرض کنم سرایدار خرگوشه.
+mission.14.title	خاموشی در فاگ‌بروک
+mission.14.brief	تا قطار شرق از تقاطع نگذشته، علامت غرب را روی ایست نگه دارید. زمان‌سنج علامت نشان می‌دهد محافظ آن چه موقع دوباره فعال می‌شود.
+mission.14.station.U	نیروگاه
+mission.14.station.M	اسکلهٔ شرق
+mission.14.station.L	انبار غرب
+mission.14.phase.1	آزمایش برق اضطراری باتری
+mission.14.phase.2	گشت دستی شب
+dialogue.14_1	برق نداریم؟ بسیار خب. با شجاعت و مدارک بی‌نقص کار می‌کنیم.
+dialogue.14_2	علامت غرب دیگه جلوی خطر رو نمی‌گیره. تقاطع رو ببین و فقط وقتی سرویس دیگه رد شد بازش کن.
+dialogue.14_3	برق برگشت. چراغی که دنبالش بودیم وقتی باتری قطع بود چشمک زد.
+dialogue.14_4	پس یکی با سازوکار مکانیکی علامت می‌ده. هر چی هست، پیام از سیم‌های ما نیومده.
+mission.15.title	جدول حرکت نیمه‌شب
+mission.15.brief	ورود چهار قطار به تقاطع را نوبتی کنید و توقف‌های اضافی را به حداقل برسانید.
+mission.15.station.L	اسکلهٔ جنوب
+mission.15.station.U	مرکز مبادلهٔ بسته‌ها
+mission.15.station.M	توقفگاه نیمه‌شب
+mission.15.phase.1	توقف‌های هم‌زمان پست
+mission.15.phase.2	تقاطع یک‌دقیقه‌ای
+dialogue.15_1	چهار قطار، سه سکو، یه مسئول خط. از این نسبت خوشم میاد.
+dialogue.15_2	ورودها خیلی به هم نزدیکن. مسیر دو قطار بعدی رو هم ببین. جا هست که سرویس سریع رو اول رد کنی.
+dialogue.15_3	یه جدول از رده خارج با حرکت قطار واقعی‌ای که همین الان دیدم جور درمیاد. چه دردسر دل‌چسبی.
+dialogue.15_4	اینجا یه علامت دیگه هم هست. توی دفتر قایق هم پیداش کردم. بعد از توقفگاه پیچک یه ایستگاه بوده.
+mission.16.title	نامه‌ای از الیو
+mission.16.brief	مرسولهٔ مهرشده را اول به توقفگاه پیچک برسانید و سپس همان قطار را به ایستگاه دریاچه بفرستید.
+mission.16.station.U	توقفگاه پیچک
+mission.16.station.M	ایستگاه دریاچه
+mission.16.station.L	اسکلهٔ چوب
+mission.16.phase.1	گیرنده‌ها در اسکله
+mission.16.phase.2	با مهر پستی فراست‌پیک
+dialogue.16_1	اگه این نامه واقعاً از الیو باشه، شاید هنوز اون بیرون باشه.
+dialogue.16_2	بسته رو در توقفگاه پیچک تحویل می‌گیرن. همون قطار رو با رسید به ایستگاه دریاچه بفرست.
+mission.17.title	صعود به کوهستان
+mission.17.brief	قطار باری در شیب تند کند می‌شود. قطار مسافری سبک را از مسیر ملایم‌تر روی سکوگاه کوه بفرستید.
+mission.17.station.M	قله
+mission.17.station.U	کلبهٔ کوهستان
+mission.17.phase.1	شیب و زمان سبقت
+mission.17.phase.2	صعود با بار کامل
+dialogue.17_1	نمی‌شه به کوه گفت عجله کنه. من داد زدم، فایده نداشت.
+dialogue.17_2	لوکوموتیو سنگین توی شیب تند کند می‌شه. سریع‌السیر رو از مسیر ملایم‌تر بفرست.
+dialogue.17_3	پدرم وقتی قطار به نیمهٔ راه می‌رسید یه زنگ دستی می‌زد. صفحهٔ جدید کمی از لطفش کم کرده.
+dialogue.17_4	باز هم می‌تونیم زنگ بزنیم. بهش بگو که رسیدیم.
+dialogue.17_5	هوا این بالا رقیق‌تره. قبل از هر پیچ به زنگ گوش کن. کوه داره می‌گه کدوم خط آزاده.
+mission.18.title	تونل‌های دوقلو
+mission.18.brief	تونل میانی دوطرفه است. تا خالی نشده، قطاری را از دهانهٔ مقابل وارد نکنید.
+mission.18.station.U	دهانهٔ شمالی
+mission.18.station.L	دهانهٔ جنوبی
+mission.18.station.M	ایستگاه تونل
+mission.18.phase.1	تغییر جهت عبور از تونل
+mission.18.phase.2	آخرین سوت‌ها از خط‌الرأس
+dialogue.18_1	اگه دو قطار از دو سر وارد یه تونل بشن، هیچ‌کس جایزه نمی‌گیره.
+dialogue.18_2	تا علامتِ تونل خالی بیاد صبر کن. این علامت هم ورودی‌ها رو محافظت می‌کنه، هم ریل داخل رو.
+dialogue.18_3	دو قطار بودن و هر کدوم یه پژواک داشت. من شش سوت شمردم.
+dialogue.18_4	فقط دو سوت مال ما بود. سومی از اون‌طرف خط‌الرأس اومد.
+mission.19.title	سرویس ویژهٔ برف‌روب
+mission.19.brief	پیش از حرکت قطار مسافری، خط فرعیِ گرفتار برف را با برف‌روب باز کنید.
+mission.19.station.U	روستای بالا
+mission.19.station.M	پناهگاه قله
+mission.19.station.L	کارگاه
+mission.19.phase.1	قطارهای عقب‌افتادهٔ توفان
+mission.19.phase.2	صف قطارهای مسافری
+dialogue.19_1	برف‌روب ما کوچیک و لجبازه و کاملاً مطمئنه که اژدهاست.
+dialogue.19_2	می‌تونه از بخش سفید رد بشه. وقتی به سمت تودهٔ برف رفت، قطارهای دیگه رو پشتش صف کن.
+dialogue.19_3	راننده یه شاخهٔ کاج گذاشته بود جلوی برف‌روب. گفت هر اژدهایی دم می‌خواد.
+dialogue.19_4	موقع باز کردن سوزن این رو پیدا کرد. میلهٔ علامته که به اندازهٔ قدیمی هارت‌لاین بریده شده.
+mission.20.title	سوزن‌های یخ‌زده
+mission.20.brief	با هر عبور، یخ سوزن بالای کوه را موقتاً قفل می‌کند. مسیر خروج بعدی را پیش از رسیدن قطار تنظیم کنید.
+mission.20.station.U	برف‌زار
+mission.20.station.M	پناهگاه اسکی
+mission.20.station.L	اتاقک خط
+mission.20.phase.1	یخ روی خط‌الرأس
+mission.20.phase.2	یخبندان دوم
+dialogue.20_1	سوزن‌ یخ‌زده، چای یخ‌زده، آبروی یخ‌زده. چه صبح باشکوهی.
+dialogue.20_2	قبل از رسیدن قطار سوزن‌های خط‌الرأس رو تنظیم کن. یخ می‌تونه اهرم رو همون‌جا نگه داره.
+dialogue.20_3	روغن‌کاری تازه جواب داد. کمی صمغ، کمی روغن و یه قاشق مربای پرتقال که واقعاً لازم نبود.
+dialogue.20_4	روی دو سوزن و یه تکه نون برشته امتحان شد. گزارش هر سه خوبه.
+mission.21.title	پست بر فراز ابرها
+mission.21.brief	دارو را از مسیر کمری کوه برسانید. برای کسب مهارت، زمان دو قطار پست را با بسته‌شدن گردنه هماهنگ کنید.
+mission.21.station.U	پست ابرها
+mission.21.station.M	درمانگاه
+mission.21.station.L	روستای پایین
+mission.21.phase.1	سرویس‌های درمانگاه از لبهٔ کوه
+mission.21.phase.2	دارو در هر دو سوی کوه
+dialogue.21_1	نامه شاید تقریباً وزنی نداشته باشه، ولی برای کسی که منتظره می‌تونه همه‌چیز باشه.
+dialogue.21_2	بار سریع مال درمانگاهه. اگه گذرگاه بالا بسته شد، پست رو از لبهٔ کوه بفرست.
+dialogue.21_3	پزشک درمانگاه زود جواب داد. پاییز پارسال یه کوهنورد رو درمان کرده که چکمه‌هاش پر از میخ ریل بوده.
+dialogue.21_4	الیو همیشه از اون‌ها همراهش داشت. می‌گفت شاید آخرین تکهٔ خط رو خودت مجبور بشی درست کنی.
+mission.22.title	هشدار بهمن
+mission.22.brief	زنگ، زمان بسته‌شدن بعدی خط بر اثر برف را خبر می‌دهد. سرویس‌های دیرتر را دور دامنه بفرستید.
+mission.22.station.U	پناهگاه کوهستان
+mission.22.station.M	ایستگاه هواشناسی
+mission.22.station.L	دروازهٔ دره
+mission.22.phase.1	ورودی بازگشایی‌شده
+mission.22.phase.2	دومین هشدار برف
+dialogue.22_1	خبر خوب اینه که دقیقاً می‌دونیم برف کی می‌آد. خبر بد اینه که همه‌اش یه‌جا می‌آد.
+dialogue.22_2	پرچم‌های کنار دامنه رو ببین. هر قطاری بعد از هشدار می‌رسه، مسیر دیگه‌ای می‌خواد.
+dialogue.22_3	وقتی زنگ زد، هیچ لوکوموتیوی روی دامنه نبود. حالا گروه راه می‌تونه کار کنه.
+dialogue.22_4	زیر نشونهٔ برف یه فلاسک پیدا می‌کنن. نیکس نوشته برای گروه اکتشافه، ولی فکر کنم کاکائو توشه.
+mission.23.title	پل بلند و باریک
+mission.23.brief	قطارها را در دو جهت، نوبتی از پل بگذرانید. انشعاب‌های دو سوی پل به ایستگاه‌های کوهستان هم می‌رسند.
+mission.23.station.U	کنارهٔ شرق
+mission.23.station.L	کنارهٔ غرب
+mission.23.station.M	اتاقک علائم
+mission.23.phase.1	عبور از پل به سوی غرب
+mission.23.phase.2	آخرین تغییر سمت عبور
+dialogue.23_1	یه پل، پنج قطار و هیچ جایی برای بداهه‌کاری.
+dialogue.23_2	از هر دو علامت استفاده کن. اگه سریع‌السیر پشت باریه، کنار ورودی نزدیک صبر کن و راه سمت دور رو باز بذار.
+dialogue.23_3	پدرم اولین پیچ اون دهانه رو بست. کاش دیده بود دو سمت پل چطور با هم کار کردن.
+dialogue.23_4	مطمئنم ازت می‌خواست پیچ رو هم بررسی کنی. باهات می‌آم.
+mission.24.title	زنگ‌ها زیر یخ
+mission.24.brief	آخرین راهِ برج را تعمیر کنید. هر بار تحویل، صفحهٔ دیگری از فرستندهٔ قدیمی را فعال می‌کند.
+mission.24.station.U	برج علائم
+mission.24.station.M	اتاق باتری
+mission.24.station.L	انبار تجهیزات برف
+mission.24.phase.1	باتری‌ها به سوی قله
+mission.24.phase.2	رمزگشایی سه دسته زنگ
+dialogue.24_1	این علامت خراب نیست. یکی داره سعی می‌کنه باهامون حرف بزنه!
+dialogue.24_2	گروه و باتری‌ها رو به برج برسون. برف‌روب می‌تونه وارد خط فرعیِ بسته بشه.
+mission.25.title	خوش آمدید به براس‌بل
+mission.25.brief	قطارهایی را که از سه ورودی می‌رسند مرتب کنید. گلوگاه مرکزی را برای قطارهای عبوری باز بگذارید.
+mission.25.station.U	میدان ساعت
+mission.25.station.M	ایستگاه بزرگ مرکزی
+mission.25.station.L	ردیف انبارها
+mission.25.phase.1	گلوگاه شهر
+mission.25.phase.2	شیفت پایانی بایگانی
+dialogue.25_1	به براس‌بل خوش اومدی، جایی که قطارها وقت‌شناسن و کبوترها نه.
+dialogue.25_2	هر سه ورودی به محوطهٔ اصلی می‌رسن. وسط رو مثل درِ بارگیری ببین: هر بار فقط یکی جا می‌شه.
+dialogue.25_3	یه کبوتر نقشهٔ شهرم رو دزدید و انداخت روی سقف بایگانی.
+dialogue.25_4	عالیه. بالاخره فهمیدیم کدوم ساختمونه.
+dialogue.25_5	به براس‌بل خوش اومدی. از هر محله می‌شه ساعت رو دید و دلیل خیلی خوبی هم داره.
+mission.26.title	سریع‌السیر یا باری؟
+mission.26.brief	قطار سریع‌السیر مهلت دارد. قطار باری را در ورودی خودش نگه دارید یا پیش از سریع‌السیر از مسیر مشترک بگذرانید.
+mission.26.station.M	پایانهٔ سریع‌السیر
+mission.26.station.U	گذر بازرگانان
+mission.26.station.L	انبار قطار باری
+mission.26.phase.1	صندوق‌ها در خط ورودی شهر
+mission.26.phase.2	آخرین نوبت بار بازرگانان
+dialogue.26_1	مسافرها سرعت می‌خوان. بازرگان‌ها صندوق‌هاشون رو می‌خوان. من ناهار می‌خوام.
+dialogue.26_2	مهلت سریع‌السیر روی بلیت چاپ شده. قبل از حرکت باریِ پُر، مسیر سریع‌السیر رو باز نگه دار.
+dialogue.26_3	قطار مسافری سر دقیقه رسید و همهٔ صندوق‌ها به نوبتشون رسیدن. یکی یه جدول خیلی خوب نوشته.
+dialogue.26_4	یکی هم ناهار آورده. رئیس بازرگان‌هاست. می‌خواد دربارهٔ گربهٔ ایستگاه حرف بزنه.
+mission.27.phase.1	محوطهٔ پل گردان
+mission.27.phase.2	تحویل دوبارهٔ محوطه
+dialogue.27_1	سوزن راه‌آهن که می‌چرخه؟ یا عاشقشم یا ازش وحشت دارم.
+dialogue.27_2	پل گردان رو بچرخون تا پیکانش با خروجی درست هم‌راستا بشه. وقتی قطار روی پل باشه، پل قفل می‌مونه.
+dialogue.27_3	می‌چرخه، می‌ایسته و درست جا می‌افته. چند تا حرف نامهربونم دربارهٔ مهندس شهر رو پس می‌گیرم.
+dialogue.27_4	پیامت رو می‌رسونم. مادربزرگم اون پل رو طراحی کرده.
+mission.28.phase.1	تعویض نوبت بازار فانوس
+mission.28.phase.2	بستن غرفه‌های خوراکی
+dialogue.28_1	بازار تا روی سکو کشیده شده. باز هم.
+dialogue.28_2	دنبال فانوس و شمارش معکوس کوچیک بگرد. بین نوبت‌های بازار خط باز می‌شه.
+dialogue.28_3	بقال از قطار فانوسش رو بیرون گرفت و بچه‌هاش تا دروازه کنار قطار دویدن.
+dialogue.28_4	مجوز سکو برای همین یه بند داره. خودم نوشتمش.
+mission.29.title	شیفت هفت‌دقیقه‌ای
+mission.29.brief	گلوگاه شهر را باز نگه دارید. برای کسب مهارت در هفت دقیقه شیفت را تمام کنید و مراقب قطع برق برنامه‌ریزی‌شده باشید.
+mission.29.station.U	پست شمال
+mission.29.station.M	براس‌بل مرکزی
+mission.29.station.L	محوطهٔ بازرگانان
+mission.29.phase.1	آماده‌شدن دوبارهٔ اتاق علائم
+mission.29.phase.2	دفتر بی‌خطا برای اسلیت
+mission.29.phase.3	بازرسی نهایی ساعت
+dialogue.29_1	هفت دقیقه؟ عالیه. نگران بودم زیادی وقت داشته باشیم.
+dialogue.29_2	علامت میانی پشت هر قطار به حالت ایست برمی‌گرده. برای هر سرویس تازه سوزن رو تنظیم کن و علامت رو باز کن.
+dialogue.29_3	همهٔ واگن‌های برنامه به مقصد رسیدن. ساعت برنجی یه دقیقه عقبه. بهتره به ساعت‌ساز نگیم.
+dialogue.29_4	می‌شه توی گزارش رسمی بنویسیم آرام به نظر می‌رسیدم؟ تا پنجه‌هام از لرزش بیفتن می‌تونم بنویسمش.
+mission.30.title	دستور بازرس
+mission.30.brief	اسلیت علامت قدیمی را ناامن اعلام کرده است. تا وقتی قطار دیگری بخش تقاطع را اشغال کرده، علامت را روی ایست نگه دارید.
+mission.30.station.M	سکوی بازرسی
+mission.30.station.U	پایانهٔ شهر
+mission.30.station.L	سالن بار
+mission.30.phase.1	دو سوی تقاطع
+mission.30.phase.2	بازرس کنار علامت
+dialogue.30_1	محافظِ غرب را خراب علامت زده‌ام. تا آزاد شدن بخش، آن مسیر را بسته نگه دار.
+dialogue.30_2	اسلیت سخت می‌گیره چون مردم به این خط وابسته‌ن. اونجا هر بار فقط یه قطار رد بشه.
+dialogue.30_3	به این آسانی تحت تأثیر قرار نمی‌گیرم. متأسفانه این کار واقعاً چشمگیر بود.
+dialogue.30_4	از طرف هر دومون قبولش می‌کنم.
+mission.31.title	چالش مدیر راه‌آهن
+mission.31.brief	اسلیت یک بازهٔ دسترسی به سکو، یک مسیر در اختیار گروه تعمیر و چند قطار تندروی اولویت‌دار تعیین کرده است. سرویس‌های اضافه را با کمترین توقف در جدول جا دهید.
+mission.31.station.U	شهرداری
+mission.31.station.M	گذر شمال
+mission.31.station.L	مرکز مبادله
+mission.31.phase.1	جدول تازهٔ شهر
+mission.31.phase.2	اثبات ظرفیت خط
+dialogue.31_1	بسیار خب. نشانم بده که ایمنی و بلندپروازی می‌توانند در یک خط جا بگیرند.
+dialogue.31_2	دو بازه، یه سریع‌السیر و چند خروجی. ببینیم همین محوطه از پس چه کاری برمی‌آد.
+dialogue.31_3	مجوز قطار مسافری روی هارت‌لاین را نمی‌دهم. می‌توانم مجوز یک بررسی جدی را بدهم.
+dialogue.31_4	قبوله. همون وقتی که الیو رفت باید ازت می‌خواستم کمک کنی.
+mission.32.title	جدول حرکت ناممکن
+mission.32.brief	بلیت بایگانی را بخوانید. اول در سکوی چاپ‌شده توقف کنید تا با مهر بلیت، ایستگاه گمشده مشخص شود.
+mission.32.station.U	بایگانی ساعت
+mission.32.station.M	سکوی پنهان
+mission.32.station.L	اسناد عمومی
+mission.32.phase.1	مسیرهای حذف‌شده از دفتر
+mission.32.phase.2	اعزام قطار بایگانی
+dialogue.32_1	این قطارها غیب نشدن. یکی مسیری رو که ازش می‌گذشتن از روی نقشه پاک کرده.
+dialogue.32_2	اول در بایگانی ساعت توقف کن. بعد همون بسته رو به سکویی برسون که جاش توی جدول خالیه.
+mission.33.title	نخستین باران
+mission.33.brief	پیش از آنکه هشدارها به بسته‌شدن خط تبدیل شوند، تدارکات را از دشت سیلابی خارج کنید.
+mission.33.station.U	انبار کنار رود
+mission.33.station.M	زمین مرتفع
+mission.33.station.L	پناهگاه جنوب
+mission.33.phase.1	خواندن نشانگر رود
+mission.33.phase.2	پناهگاه‌های بالادست
+dialogue.33_1	یه کم بارون هیچ‌وقت ویسل‌وود رو از کار ننداخته. البته بارون خیلی زیاد شاید بتونه.
+dialogue.33_2	پناهگاه داره آماده می‌شه. تدارکات رو می‌شمرم که هیچی به دشت سیلابی برنگرده.
+dialogue.33_3	کارکنان انبار زیر بارون رفتن بیرون و همهٔ صندوق‌ها رو از نردبون بالا دادن. چیزی جا نموند.
+dialogue.33_4	یکی از صندوق‌ها پر از شمع تولد بود. انگار آب و تولد با هم منافاتی ندارن.
+dialogue.33_5	بارون داره توی دره پایین می‌آد. اسم آدم‌هایی که سر راهشن داره وارد جدول ما می‌شه.
+mission.34.title	دارو برای میپل‌بروک
+mission.34.brief	کوتاه‌ترین مسیر به درمانگاه میپل‌بروک را برای قطار حامل دارو باز کنید.
+mission.34.station.U	مرکز اعزام
+mission.34.station.M	درمانگاه میپل‌بروک
+mission.34.station.L	انبار جنوب
+mission.34.phase.1	اتاق انتظار درمانگاه
+mission.34.phase.2	داروخانهٔ شب
+dialogue.34_1	هر دقیقه مهمه. بذار این یکی به کار بیاد.
+dialogue.34_2	درمانگاه اول دارو می‌خواد. راه میپل‌بروک رو باز نگه دار و بعد بقیهٔ تدارکات رو بیار.
+dialogue.34_3	پزشک دم دره. می‌گه اولین نوبت دارو همین الان داره می‌ره طبقهٔ بالا.
+dialogue.34_4	بیمار برای راننده نقاشی قطارمون رو فرستاده. دودکشش از درمانگاه بلندتره.
+mission.35.title	سریع‌السیر آتش‌نشانی
+mission.35.brief	گروه آتش‌نشانی را به نخستین توقف برسانید و سپس به کارگاه بفرستید. سرویس‌های مسافری را از مسیرهای دیگر عبور دهید.
+mission.35.station.U	شیر آتش‌نشانی
+mission.35.station.M	کارگاه
+mission.35.station.L	تالار گردهمایی
+mission.35.phase.1	تعویض گروه آتش‌نشانی
+mission.35.phase.2	بازگشت ابزار به کارگاه
+dialogue.35_1	ریل‌ها رو خالی کنید! آتش‌نشانی داره می‌آد!
+dialogue.35_2	لوکوموتیو قبل از کارگاه باید از شیر آتش‌نشانی آب بگیره. هر دو توقف رو به همین ترتیب بده.
+dialogue.35_3	کارگاه سالمه. شاگردها پیش از رسیدن آتش‌نشانی ابزارهاشون رو با فرغون بردن بیرون.
+dialogue.35_4	سرکارگر می‌گه یه سوت نو بهت بدهکاره. گفتم این قولش ممکنه سُر بخوره.
+mission.36.title	محلهٔ فانوس‌ها
+mission.36.brief	محافظِ علامت کارگاه از کار افتاده است. برای حرکت ایمن قطارها، وضعیت هر بخش را از روی فانوس‌ها بخوانید.
+mission.36.station.U	گذر فانوس‌ها
+mission.36.station.M	کارگاه برق
+mission.36.station.L	کلبهٔ نگهبان
+mission.36.phase.1	چراغ‌های کنار کارگاه
+mission.36.phase.2	برقراری دوبارهٔ برق محله
+dialogue.36_1	شاید چراغ‌ها رو از دست داده باشیم، ولی راه‌آهن هنوز سر جاشه.
+dialogue.36_2	فانوس کنار علامت، پشتیبانشه. شکل‌ها رو بخون و حواست به محافظ خراب ورودی غرب باشه.
+dialogue.36_3	وقتی آخرین قطار رو شنیدن، همهٔ خانه‌های گذر فانوس‌ها پشت پنجره شمع گذاشتن.
+dialogue.36_4	خواهرم هم وقتی دیر می‌رسیدم همین کار رو می‌کرد. فکر می‌کردم نمی‌دونه که می‌دیدمش.
+mission.37.title	قطار باری مهارنشده
+mission.37.brief	مسیر قطار باری را به خط فرعی طولانی عوض کنید. وقتی لوکوموتیو وارد بخش علامت‌خورده شد، ترمز اضطراری بزنید.
+mission.37.station.U	توقفگاه شمال
+mission.37.station.M	کارگاه
+mission.37.station.L	خط فرار
+mission.37.phase.1	بازیابی واگن‌های از کنترل خارج‌شده
+mission.37.phase.2	ازسرگیری رفت‌وآمد ایمن
+dialogue.37_1	اون قطار خیلی بزرگه و خیلی کم داره ترمز می‌گیره!
+dialogue.37_2	بفرستش توی خط فرار. صبر کن لوکوموتیو وارد شاخهٔ بلند بشه و تا جا داره ترمز اضطراری بزن.
+dialogue.37_3	راننده همین الان پایین اومد. می‌لرزه، ولی سالمه. شن درست همون‌جا که باید چرخ‌ها رو گرفت.
+dialogue.37_4	نمی‌دونستم می‌تونم این‌قدر نگران یه لوکوموتیو باری بشم. دفعهٔ بعد بذار چیز خسته‌کننده‌ای حمل کنه.
+dialogue.37_5	بذار قطار وارد خط فرار بشه، بعد ترمز اضطراری بزن. اول باید لوکوموتیو از سوزن بگذره.
+mission.38.title	کاروان تعمیرات
+mission.38.brief	دو بخش آسیب‌دیده از توفان را تعمیر کنید. قطارهای امداد را پشت گروه تعمیر نگه دارید و به بازهٔ بازبودن پل دقت کنید.
+mission.38.station.U	پست تعمیر شمال
+mission.38.station.M	پست تعمیر جنوب
+mission.38.station.L	انبار خشک
+mission.38.phase.1	قطارهای امداد پشت گروه تعمیر
+mission.38.phase.2	تحویل کاروان امداد
+dialogue.38_1	هر ریلی که تعمیر می‌شه، مردم دره رو یه کم به هم نزدیک‌تر می‌کنه.
+dialogue.38_2	توفان دو جا رو خراب کرده. اول تعمیرات رو بفرست، بعد قطارهای امداد رو از مسیر باز عبور بده.
+dialogue.38_3	گروه سوزن‌بانی پیش از عبور قطار مسافری تک‌تک مترهای خط رو پیاده بررسی کرد.
+dialogue.38_4	اسمشون رو روی تابلو نگه دار. خیلی‌ها باید بدونن امشب چه کسی به خونه رسوندشون.
+mission.39.title	سرویس ویژهٔ مدرسه
+mission.39.brief	بچه‌ها را از سکوی مدرسه به روستای خودشان برسانید. قطارهای امداد را از مسیری دور از محل دیدار خانواده‌ها عبور دهید.
+mission.39.station.U	مدرسه
+mission.39.station.M	سکوی خانه
+mission.39.station.L	پناهگاه جنوب
+mission.39.phase.1	رفت‌وآمد مدرسه در دو جهت
+mission.39.phase.2	خانواده‌ها در سکوی آخر
+dialogue.39_1	یه ایستگاه پر از بچه‌های ترسیده داریم. بذار یه دلیل برای لبخند زدن بهشون بدیم.
+dialogue.39_2	اول سکوی مدرسه، بعد خانه. هر سه سرویس مدرسه همین دو توقف رو دارن.
+dialogue.39_3	تمام مسافرهای یه واگن داشتن دربارهٔ یه گربهٔ شجاع ایستگاه آواز می‌خوندن.
+dialogue.39_4	یکی پرسیده مسئول خط می‌تونه دوشنبه به مدرسه بیاد. گفتم فقط اگه کیک باشه.
+mission.40.title	آخرین گذرگاه امن
+mission.40.brief	اسناد بایگانی و آخرین سرویس‌های مسافری را پیش از بسته‌شدن طولانی پل عبور دهید. سرویس‌های دیرتر را از مسیر داخلی بفرستید.
+mission.40.station.U	بایگانی مرتفع
+mission.40.station.L	پناهگاه غرب
+mission.40.station.M	انبار مسیر داخلی
+mission.40.phase.1	عبور از مسیر داخلی پیش از بسته‌شدن دوبارهٔ پل
+mission.40.phase.2	تدارکات اضطراری و آخرین اسناد
+dialogue.40_1	شاید پل فروبریزد. راه‌آهن لازم نیست از کار بیفتد.
+dialogue.40_2	اسناد رو خارج کن و قطارهای دیرتر رو از مسیر داخلی بفرست. تا ما رد بشیم اسلیت ورودی غرب رو می‌گیره.
+mission.41.title	نقشهٔ هارت‌لاین
+mission.41.brief	هر دو بخش آسیب‌دیده را با لوکوموتیو بازرسی باز کنید و نقشه را به سرایدار برسانید.
+mission.41.station.U	نشانگر اول
+mission.41.station.M	پست سرایدار
+mission.41.station.L	انبار تدارکات
+mission.41.phase.1	واگن‌های نقشه‌برداری پس از بازرسی
+mission.41.phase.2	سرایدار انتهای خط
+dialogue.41_1	ایناهاش. تمام این مدت جلوی چشممون بود و نمی‌دیدیمش.
+dialogue.41_2	قطار تعمیرات رو از هر دو ورودی آسیب‌دیده بگذرون. آخرین توقفش باید پست سرایدار باشه.
+dialogue.41_3	روی نشانگر شیار افتاده. مردم سال‌ها با انگشت روی قلبش کشیده‌ن.
+dialogue.41_4	وقتی بچه بودیم الیو نقش این نشانگر رو روی کاغذ برداشت. یادمه فکر می‌کردم برای پیدا کردن اون‌سر خط همهٔ وقت دنیا رو داریم.
+dialogue.41_5	من و الیو کنار اولین نشانگر هارت‌لاین به هم قول دادیم. گفتیم وقتی بزرگ شدیم تا اون‌سر خط با قطار می‌ریم.
+mission.42.title	ایستگاه‌های خاموش
+mission.42.brief	ایستگاه‌های قدیمی را به‌ترتیب بازسازی کنید. قطارهای باتری و تدارکات پس از تعمیر هر بخش وارد خط می‌شوند.
+mission.42.station.U	گودی تاریک
+mission.42.station.M	ایستگاه فانوس
+mission.42.station.L	انبار باتری
+mission.42.phase.1	تدارکات در مسیر چراغ‌ها
+mission.42.phase.2	روشن کردن آخرین انبار
+dialogue.42_1	ایستگاه‌به‌ایستگاه، چراغ‌به‌چراغ. می‌تونیم دوباره راهش بندازیم.
+dialogue.42_2	قطار تعمیرات سه توقف داره. بذار بخش‌های خاموش رو باز کنه، بعد تدارکات رو بفرست.
+dialogue.42_3	سه تابلوی چراغ روشنه. جریان قدیمی اون‌قدر ثابته که صدای تق‌تق رله رو از پشت دیوار می‌شنوم.
+dialogue.42_4	یکی همهٔ این سال‌ها باتری‌ها رو خشک نگه داشته. ما فقط آخرین نفرهای این کاریم.
+mission.43.title	رمز رئیس پست
+mission.43.brief	ترتیب ایستگاه‌های هر مرسوله را بخوانید. هر توقف، نشانی پاکت بعدی را نشان می‌دهد.
+mission.43.station.U	مهر مومی
+mission.43.station.M	تمبر آبی
+mission.43.station.L	نامه‌های گمشده
+mission.43.phase.1	سه تمبر اول
+mission.43.phase.2	فهرست رمزدار مرسوله‌ها
+dialogue.43_1	معلومه که از جدول پست استفاده کرده. الیو همیشه می‌گفت نامه‌ها خودشون می‌دونن کجا برن.
+dialogue.43_2	تمبرا روی بلیت به‌ترتیب اومدن. قبل از انتخاب راه باز، توقف‌های هر قطار رو ببین.
+dialogue.43_3	جواب همینه. تمبر آبی بعد از مهر مومی. نشانی نامهٔ آخر مال شهری بود که روی نقشهٔ جدید نیست.
+dialogue.43_4	اسمش رو بلند بخون. پیش از سوت بعدی، دست‌کم این رو به مردم اونجا بدهکاریم.
+mission.44.title	ایستگاه فراموش‌شده
+mission.44.brief	کمک‌های اولیه را به آبادی پنهان برسانید. سپس قطار مسافریِ حامل رِن را بفرستید.
+mission.44.station.U	اجاق دوردست
+mission.44.station.M	خانهٔ چراغ راهنما
+mission.44.station.L	کارگاه
+mission.44.phase.1	غذا و سوخت برای اجاق دوردست
+mission.44.phase.2	مسافران در دیدار دوباره
+dialogue.44_1	اجاق دوردست. کد پستی قدیمی به اونجا می‌رسید. قبل از لوکوموتیو مسافری، تدارکات رو بفرست.
+dialogue.44_2	سکوی دوردست سر جاشه. گروهی کنار دروازه با فانوس ایستاده‌ن. منتظر علامت عبورشون بمون.
+dialogue.44_3	رِن؟ واقعاً خودتی؟ می‌دونستم یکی صدای سوت رو می‌شنوه.
+dialogue.44_4	کلاهت رو پشت میزم نگه داشتم. الیو، باید همون اول، قبل از خشک‌شدن شبنم روی ریل‌ها، دنبالت می‌گشتم.
+dialogue.44_5	تمام توفان‌ها چراغ ایوون رو روشن نگه داشتم. آخرین شب صاف، دیدم چراغت جواب چراغم رو داد.
+mission.45.title	اثبات در روشنایی روز
+mission.45.brief	مسافران عادی، سریع‌السیر اولویت‌دار و واگن بازرسی را از دوراهی بازسازی‌شده به سلامت بگذرانید.
+mission.45.station.M	هارت‌لاین مرکزی
+mission.45.station.U	تفرجگاه بالا
+mission.45.station.L	خط فرعی بار
+mission.45.phase.1	تأیید ایمنی سرویس مسافری
+mission.45.phase.2	مجوز راه‌اندازی هارت‌لاین
+dialogue.45_1	وقتی رانش زمین ریل رو قطع کرد، با یه زنگ در و پیستون برنجی دستگاه تازه‌ای برای تکرار پیام ساختیم. مردم اجاق دوردست پناهم دادن.
+dialogue.45_2	امروز ایستگاه‌ها رو با سرویس‌های مسافری عادی امتحان می‌کنیم. این دره حق داره یه جدول منظم داشته باشه.
+dialogue.45_3	برای نخستین بار در کارم خوشحالم که اشتباهم ثابت شد. مجوز بازگشایی خط صادر شد.
+dialogue.45_4	چه صدای خوبی. تقریباً به خوبی سوتی که از اون‌سر تپه بیاد.
+mission.46.title	توفان پیش از سپیده‌دم
+mission.46.brief	شاخهٔ زهکشی را تعمیر کنید و قطار امداد را پیش از بسته‌شدن دوبارهٔ پل آمادهٔ عبور کنید.
+mission.46.station.U	پناهگاه مرتفع
+mission.46.station.M	درمانگاه هارت‌لاین
+mission.46.station.L	انبار زهکشی
+mission.46.phase.1	زهکش مسیر داخلی
+mission.46.phase.2	امداد از روی پل بازگشایی‌شده
+dialogue.46_1	تا اینجا اومدیم که حالا راه‌آهنمون رو از دست ندیم!
+dialogue.46_2	یه موج دیگه از توفان مونده. خط زهکشی رو تعمیر کن، راه قطارهای امداد رو باز کن و منتظر نشانگر پل بمون.
+dialogue.46_3	گروه اون‌طرف خبر داد آب اونجا هم داره پایین می‌ره. دو سر خط یه کتری گرم منتظرمونه.
+dialogue.46_4	هر دو طرف پل زنگ وصل کردم. حرفشون امشب اینه: ما هنوز اینجاییم.
+mission.47.title	قطار نیمه‌شب
+mission.47.brief	قطار نیمه‌شب را از هر سه توقف یادبود بگذرانید. بین توقف‌هایش، سرویس‌های محلی را به راه بیندازید.
+mission.47.station.U	ویسل‌وود
+mission.47.station.M	براس‌بل
+mission.47.station.L	خانهٔ هارت‌لاین
+mission.47.phase.1	نور فانوس‌ها در دره
+mission.47.phase.2	پنجره‌های واگن در خانه
+dialogue.47_1	همه سوار قطار نیمه‌شب. توقف بعدی، خانه.
+dialogue.47_2	هر سه توقف رو لازم داره. قطارهای محلی بین توقف‌ها به کارشون ادامه بدن. بذار همه رد شدنش رو ببینن.
+dialogue.47_3	سرتاسر راه مردم روی لبهٔ پنجره‌ها چراغ گذاشته بودن. نانوا حتی چراغش رو شبیه یه طلوع کوچولو درست کرده.
+dialogue.47_4	تا شما رو اونجا منتظر ندیدم، نمی‌دونستم چقدر دلم برای شکل یه شهر توی شب تنگ شده بود.
+mission.48.title	آخرین سوت
+mission.48.brief	خط دره را در سه نوبت بازگشایی کنید. قطارهای جشنواره را به مقصد برسانید، الیو را از توقف‌های قدیمی بگذرانید و آخرین سرویس را وارد ویسل‌وود کنید.
+mission.48.station.U	اجاق دوردست
+mission.48.station.M	تالار دیدار دوباره
+mission.48.station.L	ویسل‌وود مرکزی
+mission.48.phase.1	آمدن اجاق دوردست به دره
+mission.48.phase.2	آخرین سوت
+dialogue.48_1	چراغ‌های پل روشنه. بچه‌ها هر پرچمی رو که می‌تونستن بردارن آورده‌ن. امروز می‌تونیم خط همهٔ دره رو باز کنیم.
+dialogue.48_2	یه جدول آخر. قطار جشنواره رو از اجاق دوردست و تالار دیدار دوباره به ویسل‌وود برسون. من توی آخرین قطارم.
+dialogue.48_3	ارزش راه‌آهن فقط به ریل‌ها و قطارهاش نیست. به همهٔ جاهاییه که می‌تونیم با هم بهشون برسیم.
+dialogue.48_4	رِن، خونهٔ خوبی داشتم که بهش برگردم. حالا دو تا دارم. با هم سوت بزنیم؟
+dialogue.48_5	اولین حرکت فردا رو نوشتم. بعد یکی هم برای پس‌فردا. چه حس خوبی بود که می‌شد روی صفحه جا خالی گذاشت.
+dialogue.48_6	هنوز زوده. رِن، یه فنجون دیگه بریز. وقت داریم ورود اولین قطار رو تماشا کنیم.
+cosmetic.item.0_1	لوکوموتیو زنبورعسل
+cosmetic.item.0_2	آبی سلطنتی
+cosmetic.item.0_3	اژدهای کوچک
+cosmetic.item.0_4	شکوفهٔ گیلاس
+cosmetic.item.0_5	سرویس ویژهٔ دانه‌برف
+cosmetic.item.0_6	مسِ ساعت‌ساز
+cosmetic.item.0_7	دوست جنگل
+cosmetic.item.0_8	موشک رنگین‌کمانی
+cosmetic.item.0_9	کاکائوی گرم
+cosmetic.item.0_10	تندروی شب‌تاب
+cosmetic.item.0_11	ستارهٔ نیمه‌شب
+cosmetic.item.0_12	تندروی گل جعفری
+cosmetic.item.0_13	سنگ ماه
+cosmetic.item.0_14	سرویس ویژهٔ نعناع
+cosmetic.item.0_15	سوت طلایی
+cosmetic.item.1_0	واگن آب‌نبات
+cosmetic.item.1_1	سبد گل
+cosmetic.item.1_2	واگن پست قدیمی
+cosmetic.item.1_3	بار طلایی
+cosmetic.item.1_4	اتاقک زمستانی
+cosmetic.item.1_5	واگن جشنواره
+cosmetic.item.1_6	صندوق‌های میوه
+cosmetic.item.1_7	واگن ماه
+cosmetic.item.1_8	مرسولهٔ اتحادیه
+cosmetic.item.1_9	واگن خواب سلطنتی
+cosmetic.item.1_10	واگن قیفی گچ
+cosmetic.item.1_11	جهانگرد
+cosmetic.item.2_0	علامت بازویی نعنایی
+cosmetic.item.2_1	فانوس اخگر
+cosmetic.item.2_2	پیکان سفید
+cosmetic.item.2_3	دیسک آبی
+cosmetic.item.2_4	چراغ خانه
+cosmetic.item.2_5	نشان برفی
+cosmetic.item.2_6	برنج شهری
+cosmetic.item.2_7	پایهٔ تمشکی
+cosmetic.item.2_8	فانوس دوتایی
+cosmetic.item.2_9	علامت هارت‌لاین
+cosmetic.item.3_0	جعبهٔ گل پنجره
+cosmetic.item.3_1	فانوس‌های کاغذی
+cosmetic.item.3_2	پرچم‌های ریسه‌ای
+cosmetic.item.3_3	ساعت بزرگ
+cosmetic.item.3_4	باغ رز
+cosmetic.item.3_5	تاج‌های برفی
+cosmetic.item.3_6	سقف ساعت‌ساز
+cosmetic.item.3_7	گلدان‌های بارانی
+cosmetic.item.3_8	بشکه‌های باغ
+cosmetic.item.3_9	طاق دیدار
+cosmetic.item.4_0	گلبرگ‌های رز
+cosmetic.item.4_1	رد شب‌تاب
+cosmetic.item.4_2	غبار برفی
+cosmetic.item.4_3	جرقه‌های شکر
+cosmetic.item.4_4	بخار نعنایی
+cosmetic.item.4_5	حلقه‌های جوهر
+cosmetic.item.4_6	آواز ستاره
+cosmetic.item.4_7	نت‌های طلایی
+cosmetic.item.5_0	کلاه ایستگاه
+cosmetic.item.5_1	کلاه روزنامه‌فروش
+cosmetic.item.5_2	کلاه باغبان
+cosmetic.item.5_3	تاج کوچک
+cosmetic.item.5_4	هود برفی
+cosmetic.item.5_5	کلاه ایمنی آتش‌نشانی
+cosmetic.item.5_6	کلاه بلند جشنواره
+cosmetic.item.5_7	کلاه هارت‌لاین
+achievement.bright.title	نگهبانان روشنایی
+achievement.bright.description	شیفت بازسازی سه ایستگاه را کامل کنید.
+achievement.chapter1.title	کارآزمودهٔ ویسل‌وود
+achievement.chapter1.description	فصل ویسل‌وود را تمام کنید.
+achievement.chapter2.title	چراغ مه
+achievement.chapter2.description	فصل فاگ‌بروک را تمام کنید.
+achievement.chapter3.title	بر فراز کوه
+achievement.chapter3.description	فصل فراست‌پیک را تمام کنید.
+achievement.chapter4.title	مهر برنجی
+achievement.chapter4.description	فصل براس‌بل را تمام کنید.
+achievement.chapter5.title	پس از باران
+achievement.chapter5.description	فصل استورم‌واچ را تمام کنید.
+achievement.chapter6.title	دره‌ای یکپارچه
+achievement.chapter6.description	فصل هارت‌لاین را تمام کنید.
+achievement.choice.title	در مسیر درست
+achievement.choice.description	یک شیفت را با انجام هدف اختیاری به پایان برسانید.
+achievement.collection.title	مجموعه‌دار لوکوموتیو
+achievement.collection.description	ده آیتم تزئینی داشته باشید.
+achievement.collection2.title	گنجینهٔ دره
+achievement.collection2.description	سی آیتم تزئینی داشته باشید.
+achievement.endless.title	جدول بی‌انتها
+achievement.endless.description	در یکی از محوطه‌های بی‌پایان رکورد ثبت کنید.
+achievement.favorite.title	محبوب من
+achievement.favorite.description	یک آیتم تزئینی را به علاقه‌مندی‌ها اضافه کنید.
+achievement.finish.title	آخرین سوت
+achievement.finish.description	داستان را تمام کنید و همه را به خانه برسانید.
+achievement.freight.title	یک قطار پُر
+achievement.freight.description	صد تحویل نهایی انجام دهید.
+achievement.midnight.title	بلیت نیمه‌شب
+achievement.midnight.description	سرویس یادبود قطار نیمه‌شب را کامل کنید.
+achievement.no_stop.title	دست‌های مطمئن
+achievement.no_stop.description	یک مأموریت را بدون استفاده از ترمز اضطراری کامل کنید.
+achievement.perfect.title	معیار طلایی
+achievement.perfect.description	در یک شیفت داستانی سه ستاره بگیرید.
+achievement.repair.title	آچار به دست
+achievement.repair.description	یک بخش خط را با قطار تعمیرات باز کنید.
+achievement.repair12.title	ریل پابرجا
+achievement.repair12.description	دوازده بخش خط را تعمیر کنید.
+achievement.rookie.title	آغاز خدمت
+achievement.rookie.description	چهار شیفت داستانی را کامل کنید.
+achievement.runaway.title	مهار به‌موقع
+achievement.runaway.description	شیفت قطار باری مهارنشده را کامل کنید.
+achievement.shopping.title	نخستین رنگ
+achievement.shopping.description	یک آیتم تزئینی بخرید.
+achievement.star100.title	علامتی در آسمان
+achievement.star100.description	به ۱۰۰ ستاره برسید.
+achievement.star20.title	صورت فلکی
+achievement.star20.description	به ۲۰ ستاره برسید.
+achievement.star60.title	نگهبان شب
+achievement.star60.description	به ۶۰ ستاره برسید.
+achievement.ten.title	یک دور موفق
+achievement.ten.description	در یک نوبت بی‌پایان ده تحویل انجام دهید.
+achievement.twenty.title	سرویس مستقیم
+achievement.twenty.description	در یک نوبت بی‌پایان بیست‌وپنج تحویل انجام دهید.
+achievement.wear.title	آمادهٔ کار در محوطه
+achievement.wear.description	یک آیتم تزئینی را فعال کنید.
+achievement.world.title	دور کامل دره
+achievement.world.description	در هر پنج محوطهٔ بی‌پایان رکورد ثبت کنید.
+endless.1.station.U	توقفگاه سیب
+endless.1.station.M	ادارهٔ پست
+endless.1.station.L	بازار روستا
+endless.2.station.U	فاگ‌بروک
+endless.2.station.M	نور فانوس
+endless.2.station.L	اسکلهٔ چوب
+endless.3.station.U	کنارهٔ بالا
+endless.3.station.M	برج دیده‌بانی
+endless.3.station.L	کنارهٔ پایین
+endless.4.station.U	بازار ساعت
+endless.4.station.M	مرکزی
+endless.4.station.L	سالن بار
+endless.5.station.U	توقفگاه گمشده
+endless.5.station.M	هارت‌لاین
+endless.5.station.L	پایانه
+ui.chapter_rewards	پاداش‌های فصل · {items}
+ui.workshop	تعمیرگاه لوکوموتیو
+ui.workshop_compact	تعمیرگاه
+ui.preview_item	پیش‌نمایش · %s
+ui.reset_preview	بازنشانی نما
+ui.purchase	خرید
+ui.confirm_item	%s را می‌خرید؟
+ui.catalog_group_0	قطارها
+ui.catalog_group_1	واگن‌ها
+ui.catalog_group_2	علائم
+ui.catalog_group_3	تزئین
+ui.catalog_group_4	سوت‌ها
+ui.catalog_group_5	کلاه‌ها
+ui.parade_routes	صبر کنید تا گذرگاه مستقیم باز شود و علامت را آزاد کنید، یا سوزن اول را به مسیر توقف کنارگذر بزنید.
+ui.engine_parts	قطعات لوکوموتیو
+ui.starter_parts	قطعات لوکوموتیو پایه
+ui.fit_engine_parts	نصب قطعات
+ui.parts_preview_only	برای نصب قطعات، این لوکوموتیو را تهیه کنید.
+ui.parts_starter	پایه
+ui.parts_touring	گردشگری
+ui.parts_festival	جشنواره
+ui.parts_royal	سلطنتی
+ui.part_chimney	دودکش
+ui.part_chimney_0	راست
+ui.part_chimney_1	دهانه‌باز
+ui.part_headlamp	چراغ جلو
+ui.part_headlamp_0	گرد
+ui.part_headlamp_1	فانوسی
+ui.part_roof	سقف کابین
+ui.part_roof_0	فولادی قوس‌دار
+ui.part_roof_1	تاج رنگی
+ui.part_front	سپر جلو
+ui.part_front_0	پله‌ای
+ui.part_front_1	شبکه‌ای
+ui.part_whistle	ابزار دیگ
+ui.part_whistle_0	سوت
+ui.part_whistle_1	زنگ
+ui.part_trim	تزئینات
+ui.part_trim_0	نوار برنجی
+ui.part_trim_1	حلقهٔ گل
+ui.parade_staging_busy	مسیر توقف · اشغال
+ui.parade_staging_free	مسیر توقف · آزاد
+ui.parade_crossing	گذرگاه اردک‌ها
+ui.resolution_scale	مقیاس وضوح تصویر
+ui.resolution_scale_help	فقط وضوح محوطه و گاراژ سه‌بعدی را تغییر می‌دهد. ۱۰۰٪ از وضوح اصلی استفاده می‌کند.
+ui.signalbox_dialogue	گفت‌وگو در اتاق علائم
+ui.replay_conversation	پخش دوبارهٔ گفت‌وگو
+ui.feature_deliveries	{done} از {total} توقف محلی
+ui.feature_optional	مسیر فرعی اختیاری
+ui.feature_next_departure	حرکت بعدی
+ui.feature_04_plan	با رساندن نخستین محمولهٔ پست به ایستگاه مرکزی، رئیس ایستگاه را بیدار کنید.
+ui.feature_04_done	رئیس ایستگاه مرکزی بیدار شد و دست تکان می‌دهد.
+ui.feature_05_plan	پست، مسافران و بار را به سکوهای خودشان برسانید تا سه دریچهٔ تحویل باز شود.
+ui.feature_05_done	هر سه دریچهٔ تحویل باز شده‌اند. پیپ هنوز دنبال ناهارش می‌گردد.
+ui.feature_08_plan	سرویس ۰۲ را به ویسل‌وود برسانید و بعد چراغ قدیمی تقاطع نُه را تماشا کنید.
+ui.feature_08_done	چراغ تقاطع نُه همین حالا دو بار چشمک زد. چه کسی جواب می‌دهد؟
+ui.feature_11_plan	مسیر قطار تندروی نقره‌ای را تا اسکلهٔ نقره‌ای باز کنید. مسافران قایق‌های بادبانی کوچکشان را آورده‌اند.
+ui.feature_11_done	قایق‌های بادبانی کوچک در اسکلهٔ نقره‌ای به آب افتادند.
+ui.feature_15_plan	قطار تندروی ۰۲ و قطار پست ۰۴ را به مرکز مبادلهٔ بسته‌ها برسانید. دو چراغ تابلوی قدیمی را زیر نظر بگیرید.
+ui.feature_15_done	هر دو چراغ بسته‌ها روشن شده‌اند. نشانه‌ها به جایی آن‌سوی توقفگاه پیچک اشاره می‌کنند.
+ui.feature_25_plan	سرویس جشن ۰۶ را به میدان ساعت برسانید. کبوتری از نقشهٔ شهر نگهبانی می‌کند.
+ui.feature_25_done	کبوتر میدان پرواز کرد و نقشهٔ پیپ را هم با خودش برد.
+ui.feature_29_plan	سرویس نانوایی ۰۶ دکهٔ نان ایستگاه مرکزی را باز می‌کند. مسیر اختیاری از قطعهٔ E/H می‌گذرد و تنور دکه را روشن می‌کند.
+ui.feature_29_done	دکهٔ نان ایستگاه مرکزی باز شد.
+ui.feature_29_detour	تحویل در گذرگاه ساعت انجام شد. نانوا یک سینی نان داغ آماده کرده است.
+ui.feature_34_plan	سرویس داروی ۰۲ را به درمانگاه میپل‌بروک برسانید و هنگام رسیدن، پنجرهٔ درمانگاه را تماشا کنید.
+ui.feature_34_done	پرده‌های درمانگاه میپل‌بروک باز شده‌اند و دارو به داخل رسیده است.
+ui.feature_39_plan	سرویس ۰۱ هنگام سوار کردن بچه‌ها زنگ مدرسه و هنگام رسیدن به خانه زنگ خوشامدگویی را به صدا درمی‌آورد.
+ui.feature_39_done	هر دو زنگ به صدا درآمدند. نخستین واگن مدرسه به خانه رسید.
+ui.feature_45_plan	سه توقف بازرسی را انجام دهید. برای آزمایش اختیاری تقویت‌کنندهٔ قدیمی، قطار پست ۰۱ را از قطعهٔ D/E بگذرانید.
+ui.feature_45_done	هر سه سکو مهر بازرسی اسلیت را گرفته‌اند.
+ui.feature_45_detour	تقویت‌کنندهٔ قدیمی جواب داد. اسلیت یک روبان طلایی به تابلوی بازرسی اضافه کرد.
+ui.feature_05_next	سه محمولهٔ متفاوت و سه سکو که پشت دریچهٔ هرکدام غافلگیری کوچکی هست.
+ui.feature_06_next	گروه بادکنک‌های بلفلاور سکو را بین قطارها می‌گیرد. می‌توانید قطار گروه موسیقی را بین دو پرتاب برسانید؟
+ui.feature_12_next	پل برای قایق‌ها باز می‌شود. تصمیم بگیرید قطار پست اول عبور کند یا قطار بار.
+ui.feature_16_next	نامهٔ بعدی دو مهر لازم دارد. همان قطار را از توقفگاه پیچک تا دریاچه ببرید.
+ui.feature_26_next	یک قطار تندروی وقت‌شناس و محوطه‌ای پر از صندوق. خودتان تصمیم بگیرید چه وقت قطار بار را راه بیندازید.
+ui.feature_30_next	اسلیت علامت غربی را معیوب اعلام کرده است. وضعیت قطعه‌ها را خودتان بخوانید و عبور قطارها را مدیریت کنید.
+ui.feature_35_next	پیش از خاموش کردن آتش کارگاه، تیم آتش‌نشانی باید کنار شیر آب توقف کند.
+ui.feature_40_next	پیش از بسته شدن پل، پروندهٔ نقشه‌برداری را عبور دهید و مسیر داخلی را برای قطارهای بعدی پیدا کنید.
+ui.feature_46_next	یک موج دیگر از توفان در راه است. شاخهٔ زهکشی را تعمیر کنید و قطار امداد را در زمان باز بودن پل عبور دهید.
+ui.save_newer_version	این ذخیره به نسخهٔ جدیدتری از بازی نیاز دارد. برای ادامهٔ ذخیره‌سازی، آن را در نسخهٔ جدیدتر باز کنید.
+ui.save_write_failed	پیشرفت بازی ذخیره نشد. فضای خالی دستگاه را بررسی کنید.
+ui.save_unreadable	ذخیرهٔ بازی و نسخهٔ پشتیبان آن خوانده نشدند. بازی با یک پروندهٔ تازه باز شده است.

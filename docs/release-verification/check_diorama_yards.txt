@@ -1,0 +1,3 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+DIORAMA YARDS 54 checked, 4 layouts per yard, 0 issues

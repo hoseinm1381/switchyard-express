@@ -1,0 +1,9 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+  ENDLESS 1: recoverable=OK | fair_loss=wrong_station at 23.6s
+  ENDLESS 2: recoverable=OK | fair_loss=wrong_station at 21.6s
+  ENDLESS 3: recoverable=OK | fair_loss=wrong_station at 38.4s
+  ENDLESS 4: recoverable=OK | fair_loss=wrong_station at 34.7s
+  ENDLESS 5: recoverable=OK | fair_loss=wrong_station at 24.8s
+  FESTIVAL: recoverable=OK | fair_loss=wrong_station at 21.4s
+OVERHAUL_REGRESSIONS 0 failures

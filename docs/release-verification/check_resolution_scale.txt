@@ -1,0 +1,10 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+PASS Legacy profiles use native resolution
+PASS Native board (1852, 1210), expected (1852, 1210)
+PASS Setting survives a save reload
+PASS Invalid scaling is rejected
+PASS Reduced board (1389, 908)
+PASS The camera and touch controls retain their position at 75%
+PASS Garage restores native resolution from (1107, 812) to (1476, 1082)
+RESOLUTION SCALE 0 issues

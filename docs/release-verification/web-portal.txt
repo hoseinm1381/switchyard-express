@@ -1,0 +1,3 @@
+PORTAL SDK reports local preview mode.
+WEB desktop browser animation scheduling: 57 rAF callbacks/s.
+WEB Chrome load, render, keyboard and portrait notice verified.

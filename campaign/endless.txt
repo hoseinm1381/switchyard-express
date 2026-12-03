@@ -1,0 +1,6 @@
+# Title | Routes | Stations | Origin and stops | Rotating closures | Modifiers
+Whistlewood Loop | A D G U ; B E G ; A D E H M ; C F H ; C F I L ; U H M ; M I L | U:Apple Halt M:Post Office L:Country Market | A/U A/M A/U+M B/U B/M C/M C/L C/M+L | G/U H/M | signal:A+ ; signal:B+ ; signal:C+
+Fogbrook Twilight | A D G U ; B E G ; B E H M ; C F I L ; A D H ; C F H ; U H M | U:Fogbrook M:Lamplight L:Timber Pier | A/U A/M A/U+M B/U B/M B/U+M C/M C/L | G/U D/H | fog ; signal:A+ ; signal:B+
+Frostpeak Crossing | A D E H U ; C H E F L ; B E G M ; A D F ; U G M | U:Upper Bank M:Watchtower L:Lower Bank | A/U A/M A/U+M A/L C/L B/M B/U | E/H | single:E+H ; snow ; signal:A+ ; signal:C+
+Brassbell Rush Hour | A D E G U ; A D H M ; B E H ; C F E I L ; C F H ; U H M ; M I L | U:Clock Market M:Central L:Freight Hall | A/U A/M A/U+M B/L B/M C/U C/L C/M C/M+L | H/M I/L | turn:E ; signal:B+ ; signal:C+
+Heartline After Dark | A D U H M I L ; B E G U ; B E H ; C F I ; C F H ; A D E | U:Lost Halt M:Heartline L:Terminus | A/U A/U+M+L B/M B/U+M C/L C/M+L | I/L G/U | night ; signal:A+ ; signal:B+

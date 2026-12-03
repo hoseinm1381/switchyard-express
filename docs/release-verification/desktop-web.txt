@@ -1,0 +1,6 @@
+WEB audio activated after input; first playable shift data: {"path":"/preview/switchyard/","wall_ms":40753,"received_bytes":42345592,"packages":[{"name":"index.wasm","wire":10184174,"raw":39509339},{"name":"index.pck","wire":32041331,"raw":33672032}]}
+WEB diorama desktop dispatch and same-origin IndexedDB reload passed with 115 Rail Coins.
+WEB canvas 1688 × 780 at 844 × 390 CSS and DPR 2.
+WEB active page regained focus and accepted input after real tab backgrounding.
+WEB landscape touch and both phone and tablet portrait notices passed.
+WEB diorama rendered at 1920 × 1080 and opened the campaign.

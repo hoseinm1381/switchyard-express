@@ -1,0 +1,8 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 617.14 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5050 Laptop GPU
+
+PROFILE NVIDIA GeForce RTX 5050 Laptop GPU · 3.3.0 NVIDIA 617.14 · (1280, 800) · seed 905 · tier 4 · 180s
+PROFILE 9047 frames / 180.5s wall = 50.1 FPS · p50 20.31ms · p95 30.34ms · p99 39.84ms · max 614.95ms
+PROFILE last completed frame at 180.5s · 0.00s until sampling ended
+PROFILE 24 deliveries · 4 peak active trains · 752 peak draw calls · tracked memory 63.8 to 80.1 MiB (peak 80.1 MiB)
+PROFILE (926, 605) yard target · 378 peak sampled visible yard draw calls · 46166 peak sampled yard primitives · 0 peak sampled shadow draws

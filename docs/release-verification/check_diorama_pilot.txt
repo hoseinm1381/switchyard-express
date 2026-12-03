@@ -1,0 +1,3 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+DIORAMA 27: 52 inputs, 27 stop calls, 7556 ticks, 3 stars, 0 issues

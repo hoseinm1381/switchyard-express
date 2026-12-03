@@ -1,0 +1,70 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+01 The First Whistle | 25.7s | 3 stars | 0.0s holds
+02 Breakfast Express | 91.2s | 3 stars | 0.4s holds
+03 The Great Duck Parade | 97.6s | 3 stars | 14.0s holds
+04 The Sleepy Signal | 91.7s | 3 stars | 0.0s holds
+05 Platform Mix-Up | 164.3s | 3 stars | 0.0s holds
+06 Balloons Over Bellflower | 180.8s | 3 stars | 9.5s holds
+07 The Missing Postbag | 168.3s | 3 stars | 0.0s holds
+08 Ghost at Junction Nine | 186.8s | 3 stars | 6.5s holds
+09 Into the Mist | 186.4s | 3 stars | 0.0s holds
+10 The Orchard Detour | 182.8s | 3 stars | 2.3s holds
+11 The Silver Express | 196.2s | 3 stars | 13.8s holds
+12 The Opening Bridge | 198.6s | 3 stars | 10.7s holds
+13 Platform Beneath the Vines | 198.2s | 3 stars | 0.0s holds
+14 Lights Out at Fogbrook | 185.7s | 3 stars | 13.4s holds
+15 The Midnight Timetable | 186.1s | 3 stars | 5.6s holds
+16 The Letter from Elio | 213.2s | 3 stars | 29.5s holds
+17 The Mountain Climb | 224.6s | 3 stars | 1.1s holds
+18 Twin Tunnels | 253.3s | 3 stars | 23.9s holds
+19 Snowplow Special | 211.5s | 3 stars | 0.0s holds
+20 Slippery Switches | 212.7s | 3 stars | 1.1s holds
+21 Mail Above the Clouds | 216.3s | 3 stars | 0.0s holds
+22 Avalanche Warning | 223.3s | 3 stars | 1.4s holds
+23 The Narrow Viaduct | 260.2s | 3 stars | 82.7s holds
+24 Bells Beneath the Frost | 232.1s | 3 stars | 8.0s holds
+25 Welcome to Brassbell | 227.7s | 3 stars | 10.7s holds
+26 Express or Freight? | 237.3s | 3 stars | 15.1s holds
+27 The Great Turntable | 251.9s | 3 stars | 2.1s holds
+28 Night Market Mayhem | 246.5s | 3 stars | 19.2s holds
+29 Seven-Minute Shift | 353.8s | 3 stars | 22.9s holds
+30 Inspector's Orders | 240.5s | 3 stars | 9.3s holds
+31 The Director's Challenge | 251.8s | 3 stars | 27.1s holds
+32 The Impossible Timetable | 265.8s | 3 stars | 1.1s holds
+33 First Rainfall | 250.8s | 3 stars | 0.3s holds
+34 Medicine for Maplebrook | 252.8s | 3 stars | 11.0s holds
+35 The Fire Brigade Express | 258.1s | 3 stars | 1.6s holds
+36 Lantern District | 245.7s | 3 stars | 7.1s holds
+37 The Runaway Freight | 236.8s | 3 stars | 4.5s holds
+38 Repair Convoy | 257.6s | 3 stars | 0.1s holds
+39 Schoolhouse Special | 270.4s | 3 stars | 10.5s holds
+40 The Last Safe Crossing | 258.1s | 3 stars | 135.5s holds
+41 The Heartline Map | 266.8s | 3 stars | 5.2s holds
+42 Stations in the Dark | 276.0s | 3 stars | 19.9s holds
+43 The Postmaster's Code | 276.8s | 3 stars | 4.6s holds
+44 The Forgotten Station | 277.4s | 3 stars | 0.4s holds
+45 Proof by Daylight | 277.4s | 3 stars | 17.1s holds
+46 The Storm Before Dawn | 291.6s | 3 stars | 10.1s holds
+47 The Midnight Train | 288.7s | 3 stars | 14.1s holds
+48 The Last Whistle | 304.3s | 3 stars | 8.3s holds
+CAMPAIGN 48 cleared, 48 mastery, 179.2 simulated gameplay minutes, 0 issues
+TURNTABLE 3 exits; approaching train held at 50; wagon clearance 85
+ENDLESS 1 | seed 42 | 600.0s | 60 deliveries | 11050 points | 6 traffic gaps | 4 timed | 60 efficient | 0 reopened
+ENDLESS 2 | seed 43 | 600.0s | 66 deliveries | 12330 points | 5 traffic gaps | 6 timed | 66 efficient | 0 reopened
+ENDLESS 3 | seed 44 | 600.0s | 47 deliveries | 8595 points | 4 traffic gaps | 0 timed | 47 efficient | 5 reopened
+ENDLESS 4 | seed 45 | 600.0s | 75 deliveries | 14485 points | 5 traffic gaps | 16 timed | 75 efficient | 0 reopened
+ENDLESS 5 | seed 46 | 600.0s | 65 deliveries | 13080 points | 4 traffic gaps | 23 timed | 65 efficient | 0 reopened
+FESTIVAL | seed 46 | 600.0s | 65 deliveries | 13025 points | 4 traffic gaps | 22 timed | 65 efficient | 0 reopened
+ENDLESS 1 | seed 901 | 1800.0s | 228 deliveries | 44515 points | 22 traffic gaps | 49 timed | 228 efficient | 0 reopened
+ENDLESS 1 | seed 290 | 1800.0s | 228 deliveries | 43410 points | 23 traffic gaps | 30 timed | 228 efficient | 0 reopened
+ENDLESS 2 | seed 902 | 1800.0s | 252 deliveries | 48255 points | 21 traffic gaps | 39 timed | 252 efficient | 0 reopened
+ENDLESS 2 | seed 291 | 1800.0s | 253 deliveries | 48480 points | 21 traffic gaps | 37 timed | 253 efficient | 0 reopened
+ENDLESS 3 | seed 903 | 1800.0s | 164 deliveries | 29320 points | 15 traffic gaps | 0 timed | 164 efficient | 18 reopened
+ENDLESS 3 | seed 292 | 1800.0s | 165 deliveries | 29565 points | 15 traffic gaps | 0 timed | 165 efficient | 18 reopened
+ENDLESS 4 | seed 904 | 1800.0s | 281 deliveries | 53095 points | 18 traffic gaps | 36 timed | 281 efficient | 0 reopened
+ENDLESS 4 | seed 293 | 1800.0s | 278 deliveries | 53430 points | 18 traffic gaps | 50 timed | 278 efficient | 0 reopened
+ENDLESS 5 | seed 905 | 1800.0s | 246 deliveries | 48635 points | 17 traffic gaps | 77 timed | 246 efficient | 0 reopened
+ENDLESS 5 | seed 294 | 1800.0s | 244 deliveries | 48400 points | 17 traffic gaps | 80 timed | 244 efficient | 0 reopened
+FESTIVAL | seed 905 | 1800.0s | 246 deliveries | 49270 points | 17 traffic gaps | 88 timed | 246 efficient | 0 reopened
+FESTIVAL | seed 294 | 1800.0s | 246 deliveries | 49125 points | 17 traffic gaps | 87 timed | 246 efficient | 0 reopened

@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SHIFT 29 detour 353.8s, direct 353.8s
+SHIFT 45 detour 277.4s, direct 277.4s
+SHIFT FEATURES 10 authored missions, 0 issues

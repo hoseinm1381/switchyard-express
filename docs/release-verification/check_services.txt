@@ -1,0 +1,7 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+PERSIAN 48 missions, 212 captions, and five endless yards resolved at runtime
+VOICES 212 valid clips
+MUSIC 10 cataloged cues
+ECONOMY 6019 coin catalog; 7225 coins available through campaign mastery and endless records
+SERVICES 0 failures
