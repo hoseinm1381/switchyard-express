@@ -1,0 +1,24 @@
+Switchyard Express 0.2 railway and ambient recordings
+
+Steam Whistle
+Work With Sounds / Konrad Gutkowski and Julian Blaschke
+https://commons.wikimedia.org/wiki/File:WWS_SteamWhistle.ogg
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Edited into three distinct excerpts, with fades, filtering, level matching and Ogg re-encoding. The edited excerpts are also available under CC BY 4.0. Used in audio/sfx/pip_whistle.ogg, distant_whistle.ogg and arrival.ogg.
+
+Steam Engine
+Dave Lawrence (aradlaw)
+https://commons.wikimedia.org/wiki/File:Steam_engine.ogg
+Public domain. Edited, filtered and level-matched for audio/sfx/wheels.ogg and freight.ogg.
+
+Old school bell 4 and Rain
+ezwa
+https://commons.wikimedia.org/wiki/File:Old_school_bell_4.ogg
+https://commons.wikimedia.org/wiki/File:Rain_(1).ogg
+Public domain. Trimmed and filtered for audio/sfx/bell.ogg. Crossfaded, filtered and level-matched for audio/ambience/rain.ogg.
+
+Birds forest
+Barracuda1983
+https://commons.wikimedia.org/wiki/File:Birds_forest.ogg
+Public domain. Crossfaded, filtered and level-matched for audio/ambience/yard.ogg.
